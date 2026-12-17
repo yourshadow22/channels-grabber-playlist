@@ -31,9 +31,9 @@ jobs:
 
       - name: Commit updated playlist.m3u
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
-          git add playlist.m3u
-          git diff --staged --quiet || git commit -m "Update consolidated playlist.m3u"
-          git push origin HEAD:main
+         git config user.name "github-actions[bot]"
+         git config user.email "github-actions[bot]@users.noreply.github.com"
+         git pull --rebase origin main
+         git add playlist.m3u
+         git diff --staged --quiet || git commit -m "Update consolidated playlist.m3u"
+         git push origin HEAD:main
