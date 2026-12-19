@@ -259,8 +259,6 @@ https://dlstreams.pk/stream/stream-407.php
 https://dlstreams.pk/stream/stream-410.php
 #EXTINF:-1 group-title="Canada",Sportsnet World
 https://tvnow247.top/watch/sportsnet-world/
-#EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 1
-https://dlstreams.pk/stream/stream-111.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 2
 https://dlstreams.pk/stream/stream-112.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 4
@@ -393,6 +391,8 @@ https://tvnow247.top/watch/nova-sport-cz-3/
 https://tvnow247.top/watch/nova-sport-cz-4/
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 5 CZ
 https://tvnow247.top/watch/nova-sport-cz-5/
+#EXTINF:-1 group-title="Czech Republic",Nova Sport 6 CZ
+https://dlstreams.pk/stream/stream-1026.php
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 6 CZ
 https://tvnow247.top/watch/nova-sport-cz-6/
 #EXTINF:-1 group-title="Czech Republic",OnePlay MD2 CZ
@@ -1085,126 +1085,6 @@ https://tvnow247.top/watch/sky-sports-golf-italy/
 https://dlstreams.pk/stream/stream-881.php
 #EXTINF:-1 group-title="Italy",Sky UNO Italy
 https://tvnow247.top/watch/sky-uno-italy/
-#EXTINF:-1 group-title="Live Events",About US
-https://streameast.cool/about
-#EXTINF:-1 group-title="Live Events",BOXING
-https://streameast.cool/boxingstreams5
-#EXTINF:-1 group-title="Live Events",CFB
-https://streameast.cool/cfbstreams5
-#EXTINF:-1 group-title="Live Events",CFB Cortland Red Dragons vs Baldwin Wallace Yellow Jackets 4 hours from now
-https://streameast.cool/cfb/baldwin-wallace-yellow-jackets-cortland-red-dragons/54428640
-#EXTINF:-1 group-title="Live Events",CFB Ferris State Bulldogs vs Harding Bisons 8 hours from now
-https://streameast.cool/cfb/ferris-state-bulldogs-harding-bisons/54425152
-#EXTINF:-1 group-title="Live Events",CFB Miami Hurricanes vs Texas Tech 11 hours from now
-https://streameast.cool/cfb/miami-hurricanes-texas-tech-red-raiders/54425056
-#EXTINF:-1 group-title="Live Events",CFB Montana State vs Stephen F. Austin 12 hours from now
-https://streameast.cool/cfb/montana-state-bobcats-stephen-austin-lumberjacks/54425120
-#EXTINF:-1 group-title="Live Events",CFB South Dakota State vs South Dakota 8 hours from now
-https://streameast.cool/cfb/south-dakota-coyotes-south-dakota-state/54425088
-#EXTINF:-1 group-title="Live Events",CFB Tennessee vs Iowa 4 hours from now
-https://streameast.cool/cfb/tennessee-volunteers-iowa-hawkeyes/54424992
-#EXTINF:-1 group-title="Live Events",CFB Texas vs Boise St 7 hours from now
-https://streameast.cool/cfb/texas-longhorns-boise-state-broncos/54425024
-#EXTINF:-1 group-title="Live Events",CFB UW-Whitewater Warhawks vs Wheaton Thunder 7 hours from now
-https://streameast.cool/cfb/wheaton-thunder-uw-whitewater-warhawks/54428672
-#EXTINF:-1 group-title="Live Events",Contact US
-https://streameast.cool/contact
-#EXTINF:-1 tvg-logo="https://scdnmain.net/images/blog/how-the-nfl-season-works-regular-season-playoffs-and-super-bowl-explained.webp" group-title="Live Events",How the NFL Season Works: Regular Season, Playoffs, and Super Bowl
-https://streameast.cool/blog/how-the-nfl-season-works-regular-season-playoffs-and-super-bowl-explained
-#EXTINF:-1 tvg-logo="https://scdnmain.net/images/blog/learn-how-the-nhl-stanley-cup-playoffs-work-16-teams-qualify-via-divisions-and-wild-cards-then-battle-in-a-fixed-bracket-of-best-of-seven-series-with-home-ice-advantage-and-sudden-death-ot.webp" group-title="Live Events",How the NHL Stanley Cup Playoffs Work: Format, Teams, and Rules
-https://streameast.cool/blog/how-the-nhl-stanley-cup-playoffs-work
-#EXTINF:-1 group-title="Live Events",LaLiga Sevilla vs Real Racing Club 28 minutes from now
-https://streameast.cool/laliga/real-racing-club-sevilla/54572768
-#EXTINF:-1 group-title="Live Events",MLB
-https://streameast.cool/mlbstreams5
-#EXTINF:-1 group-title="Live Events",MMA/UFC
-https://streameast.cool/mmastreams5
-#EXTINF:-1 group-title="Live Events",Multi Stream Free
-https://streameast.cool/multi-stream
-#EXTINF:-1 group-title="Live Events",NBA
-https://streameast.cool/nbastreams5
-#EXTINF:-1 group-title="Live Events",NBA Atlanta Hawks vs Orlando Magic 11 hours from now
-https://streameast.cool/nba/orlando-magic-atlanta-hawks/54145664
-#EXTINF:-1 group-title="Live Events",NBA Charlotte Hornets vs Portland Trail Blazers 10 hours from now
-https://streameast.cool/nba/charlotte-hornets-portland-trail-blazers/54145632
-#EXTINF:-1 group-title="Live Events",NBA Dallas Mavericks vs Chicago Bulls 12 hours from now
-https://streameast.cool/nba/dallas-mavericks-chicago-bulls/54145696
-#EXTINF:-1 group-title="Live Events",NBA Denver Nuggets vs Los Angeles Lakers 13 hours from now
-https://streameast.cool/nba/los-angeles-lakers-denver-nuggets/54145728
-#EXTINF:-1 group-title="Live Events",NCAA Men Arizona vs Arkansas 10 hours from now
-https://streameast.cool/ncaa-men/arkansas-razorbacks-arizona-wildcats/54171744
-#EXTINF:-1 group-title="Live Events",NCAA Men Auburn vs Wisconsin 8 hours from now
-https://streameast.cool/ncaa-men/auburn-tigers-wisconsin-badgers/54170816
-#EXTINF:-1 group-title="Live Events",NCAA Men Butler vs Georgia Tech 7 hours from now
-https://streameast.cool/ncaa-men/georgia-tech-yellow-jackets-butler-bulldogs/54170496
-#EXTINF:-1 group-title="Live Events",NCAA Men Cincinnati vs Clemson 13 hours from now
-https://streameast.cool/ncaa-men/cincinnati-bearcats-clemson-tigers/54172064
-#EXTINF:-1 group-title="Live Events",NCAA Men Fresno St. vs Sacramento State 8 hours from now
-https://streameast.cool/ncaa-men/sacramento-state-hornets-fresno-state-bulldogs/54171040
-#EXTINF:-1 group-title="Live Events",NCAA Men G. Washington vs San Francisco 10 hours from now
-https://streameast.cool/ncaa-men/george-washington-revolutionaries-san-francisco-dons/54171616
-#EXTINF:-1 group-title="Live Events",NCAA Men Georgetown vs Seton Hall 4 hours from now
-https://streameast.cool/ncaa-men/seton-hall-pirates-georgetown-hoyas/54169536
-#EXTINF:-1 group-title="Live Events",NCAA Men Marquette vs Xavier 10 hours from now
-https://streameast.cool/ncaa-men/xavier-musketeers-marquette-golden-eagles/54171776
-#EXTINF:-1 group-title="Live Events",NCAA Men Maryland vs South Carolina 5 hours from now
-https://streameast.cool/ncaa-men/south-carolina-gamecocks-maryland-terrapins/54169728
-#EXTINF:-1 group-title="Live Events",NCAA Men Ole Miss vs NC State 11 hours from now
-https://streameast.cool/ncaa-men/mississippi-rebels-north-carolina-state-wolfpack/54171808
-#EXTINF:-1 group-title="Live Events",NCAA Men Purdue vs Colorado 9 hours from now
-https://streameast.cool/ncaa-men/colorado-buffaloes-purdue-boilermakers/54171520
-#EXTINF:-1 group-title="Live Events",NCAA Men San Diego St vs BYU 14 hours from now
-https://streameast.cool/ncaa-men/san-diego-state-aztecs-brigham-young-cougars/54172128
-#EXTINF:-1 group-title="Live Events",NCAA Men Texas State vs TX Southern 6 hours from now
-https://streameast.cool/ncaa-men/texas-southern-tigers-texas-state-bobcats/54170400
-#EXTINF:-1 group-title="Live Events",NCAA Men Tulsa vs Utah State 12 hours from now
-https://streameast.cool/ncaa-men/tulsa-golden-hurricane-utah-state-aggies/54172032
-#EXTINF:-1 group-title="Live Events",NCAA Men UCLA vs Quinnipiac 8 hours from now
-https://streameast.cool/ncaa-men/quinnipiac-bobcats-ucla-bruins/54171264
-#EXTINF:-1 group-title="Live Events",NCAA Men Wake Forest vs West Virginia 7 hours from now
-https://streameast.cool/ncaa-men/wake-forest-demon-deacons-west-virginia-mountaineers/54170784
-#EXTINF:-1 group-title="Live Events",NCAA Men Washington vs Baylor 14 hours from now
-https://streameast.cool/ncaa-men/baylor-bears-washington-huskies/54172160
-#EXTINF:-1 group-title="Live Events",NCAA Women Michigan State Spartans vs Gonzaga Bulldogs 6 hours from now
-https://streameast.cool/ncaa-women/gonzaga-bulldogs-michigan-state-spartans/54176288
-#EXTINF:-1 group-title="Live Events",NCAA Women Texas Longhorns vs Duke Blue Devils 10 hours from now
-https://streameast.cool/ncaa-women/duke-blue-devils-texas-longhorns/54177536
-#EXTINF:-1 group-title="Live Events",NCAA Women UCLA Bruins vs South Carolina Gamecocks 12 hours from now
-https://streameast.cool/ncaa-women/ucla-bruins-south-carolina-gamecocks/54177600
-#EXTINF:-1 group-title="Live Events",NCAAB
-https://streameast.cool/ncaabstreams5
-#EXTINF:-1 group-title="Live Events",NFL
-https://streameast.cool/nflstreams5
-#EXTINF:-1 group-title="Live Events",NFL Buffalo Bills vs Chicago Bears 12 hours from now
-https://streameast.cool/nfl/buffalo-bills-chicago-bears/49259648
-#EXTINF:-1 group-title="Live Events",NHL
-https://streameast.cool/nhlstreams5
-#EXTINF:-1 group-title="Live Events",NHL Columbus Blue Jackets vs Los Angeles Kings 11 hours from now
-https://streameast.cool/nhl/los-angeles-kings-columbus-blue-jackets/48743712
-#EXTINF:-1 group-title="Live Events",NHL Minnesota Wild vs Montréal Canadiens 11 hours from now
-https://streameast.cool/nhl/montreal-canadiens-minnesota-wild/48743744
-#EXTINF:-1 group-title="Live Events",NHL Toronto Maple Leafs vs Tampa Bay Lightning 11 hours from now
-https://streameast.cool/nhl/tampa-bay-lightning-toronto-maple-leafs/48743776
-#EXTINF:-1 group-title="Live Events",NHL Vancouver Canucks vs San Jose Sharks 14 hours from now
-https://streameast.cool/nhl/san-jose-sharks-vancouver-canucks/48743872
-#EXTINF:-1 group-title="Live Events",NHL Washington Capitals vs St. Louis Blues 11 hours from now
-https://streameast.cool/nhl/st-louis-blues-washington-capitals/48743808
-#EXTINF:-1 group-title="Live Events",NHL Winnipeg Jets vs Dallas Stars 11 hours from now
-https://streameast.cool/nhl/dallas-stars-winnipeg-jets/48743840
-#EXTINF:-1 group-title="Live Events",Premier League Bournemouth vs Coventry City 2 hours from now
-https://streameast.cool/premier-league/bournemouth-coventry-city/54572448
-#EXTINF:-1 group-title="Live Events",Privacy Policy
-https://streameast.cool/privacy-policy
-#EXTINF:-1 group-title="Live Events",STREAM EAST
-https://streameast.cool/back
-#EXTINF:-1 group-title="Live Events",Terms of Service
-https://streameast.cool/terms
-#EXTINF:-1 tvg-logo="https://scdnmain.net/images/blog/understanding-the-nba-regular-season-play-in-tournament-and-playoffs.webp" group-title="Live Events",Understanding the NBA: Regular Season, Play-In Tournament, and Playoffs
-https://streameast.cool/blog/understanding-the-nba-regular-season-play-in-tournament-and-playoffs
-#EXTINF:-1 group-title="Live Events",WNBA Streams
-https://streameast.cool/wnbastreams3
-#EXTINF:-1 group-title="Live Events",WWE Streams
-https://streameast.cool/wwestreams5
 #EXTINF:-1 group-title="Live Events | Coupe de France",Les Ulis - St-Ouen L'Aumone
 https://dlstreams.pk/stream/stream-494.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
@@ -1239,48 +1119,20 @@ https://dlstreams.pk/cast/stream-809.php
 https://dlstreams.pk/cast/stream-925.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
 https://dlstreams.pk/cast/stream-1219.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
-https://dlstreams.pk/cast/stream-56.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
-https://dlstreams.pk/cast/stream-787.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
-https://dlstreams.pk/cast/stream-468.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
-https://dlstreams.pk/cast/stream-135.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
-https://dlstreams.pk/cast/stream-492.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
-https://dlstreams.pk/stream/stream-1026.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WJ9vBQh/be2e109ac048.png" group-title="Live Events | English League Championship",Birmingham City - West Ham United
-https://dlstreams.pk/stream/stream-1062.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MD72zbSH/ddbc1dd52eae.png" group-title="Live Events | English League Championship",Bristol City - Cardiff City
 https://dlstreams.pk/stream/stream-3061.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/MD72zbSH/ddbc1dd52eae.png" group-title="Live Events | English League Championship",Bristol City - Cardiff City
-https://dlstreams.pk/cast/stream-1.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MD72zbSH/ddbc1dd52eae.png" group-title="Live Events | English League Championship",Bristol City - Cardiff City
 https://dlstreams.pk/cast/stream-106.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MD72zbSH/ddbc1dd52eae.png" group-title="Live Events | English League Championship",Bristol City - Cardiff City
 https://dlstreams.pk/cast/stream-1218.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/vx2kV5ZZ/ad296ce3665a.png" group-title="Live Events | English League Championship",Millwall - Charlton Athletic
 https://dlstreams.pk/stream/stream-3069.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/vx2kV5ZZ/ad296ce3665a.png" group-title="Live Events | English League Championship",Millwall - Charlton Athletic
-https://dlstreams.pk/cast/stream-107.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/vx2kV5ZZ/ad296ce3665a.png" group-title="Live Events | English League Championship",Millwall - Charlton Athletic
-https://dlstreams.pk/cast/stream-2.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/vx2kV5ZZ/ad296ce3665a.png" group-title="Live Events | English League Championship",Millwall - Charlton Athletic
-https://dlstreams.pk/cast/stream-1217.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yBmpkCfj/9f82d3e87c88.png" group-title="Live Events | English League Championship",Swansea City - Preston North End
 https://dlstreams.pk/stream/stream-308.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/yBmpkCfj/9f82d3e87c88.png" group-title="Live Events | English League Championship",Swansea City - Preston North End
-https://dlstreams.pk/stream/stream-3008.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/yBmpkCfj/9f82d3e87c88.png" group-title="Live Events | English League Championship",Swansea City - Preston North End
 https://dlstreams.pk/cast/stream-108.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/yBmpkCfj/9f82d3e87c88.png" group-title="Live Events | English League Championship",Swansea City - Preston North End
-https://dlstreams.pk/cast/stream-1216.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TnPRNxk/c3a2733cccc6.png" group-title="Live Events | English League Championship",Watford - Bolton Wanderers
 https://dlstreams.pk/stream/stream-3031.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/TnPRNxk/c3a2733cccc6.png" group-title="Live Events | English League Championship",Watford - Bolton Wanderers
-https://dlstreams.pk/cast/stream-1215.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TnPRNxk/c3a2733cccc6.png" group-title="Live Events | English League Championship",Watford - Bolton Wanderers
 https://dlstreams.pk/stream/stream-36.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TnPRNxk/c3a2733cccc6.png" group-title="Live Events | English League Championship",Watford - Bolton Wanderers
@@ -1314,1591 +1166,93 @@ https://dlstreams.pk/stream/stream-121.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
 https://dlstreams.pk/stream/stream-463.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-599.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
 https://dlstreams.pk/stream/stream-64.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://taifood-blog.asia/embed/pl/2026-12-19/bre-new
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-13.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
 https://dlstreams.pk/stream/stream-91.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
+https://taifood-blog.asia/embed/pl/2026-12-19/bre-new
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
 https://dlstreams.pk/cast/stream-12.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
 https://dlstreams.pk/stream/stream-455.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-572.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
 https://dlstreams.pk/cast/stream-123.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-134.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-61.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-81.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-913.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/stream/stream-1020.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-149.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-1063.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/stream/stream-4101.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/stream/stream-4113.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/stream/stream-461.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-343.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/cast/stream-595.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/stream/stream-983.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/stream/stream-5011.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
-https://dlstreams.pk/stream/stream-2001.php
+https://dlstreams.pk/cast/stream-572.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0yNzDMtR/ac9e0a052639.png" group-title="Live Events | English Premier League",Brentford - Newcastle United
 https://dlstreams.pk/cast/stream-1214.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/chShf1SC/1b8180cc0c7d.png" group-title="Live Events | Turkish Super Lig",Konyaspor - Eyupspor
-https://dlstreams.pk/cast/stream-1201.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/chShf1SC/1b8180cc0c7d.png" group-title="Live Events | Turkish Super Lig",Konyaspor - Eyupspor
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-139.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://taifood-blog.asia/embed/laliga/2026-12-19/sev-rac
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-14.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-398.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-401.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-92.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-55.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-538.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-1061.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-137.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-1024.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-475.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-619.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-375.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-3086.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-4106.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-584.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-456.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-15.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/cast/stream-712.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-5012.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Live Events | Spanish LALIGA",Sevilla - Racing Santander
+https://dlstreams.pk/stream/stream-2002.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sps8cG5n/321a48bccfc9.png" group-title="Live Events | Turkish Super Lig",Istanbul Basaksehir - Erzurum BB
 https://dlstreams.pk/stream/stream-62.php
-#EXTINF:-1 group-title="Live Streams",24/7 Channels
-https://dlstreams.pk/24-7-channels.php
-#EXTINF:-1 group-title="Live Streams",ACB Basketball 🏀
-https://dlstreams.pk/index.php?cat=ACB+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",AHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=AHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",All
-https://dlstreams.pk/index.php
-#EXTINF:-1 group-title="Live Streams",All Soccer Events ⚽
-https://dlstreams.pk/index.php?cat=All+Soccer+Events+%E2%9A%BD
-#EXTINF:-1 group-title="Live Streams",Alpine Ski ⛷️🎿
-https://dlstreams.pk/index.php?cat=Alpine+Ski+%E2%9B%B7%EF%B8%8F%F0%9F%8E%BF
-#EXTINF:-1 group-title="Live Streams",Am. Football (NCAAF) 🏈
-https://dlstreams.pk/index.php?cat=Am.+Football+%28NCAAF%29+%F0%9F%8F%88
-#EXTINF:-1 group-title="Live Streams",Am. Football (NFL) 🏈
-https://dlstreams.pk/index.php?cat=Am.+Football+%28NFL%29+%F0%9F%8F%88
-#EXTINF:-1 group-title="Live Streams",API
-https://dlstreams.pk/api.php
-#EXTINF:-1 group-title="Live Streams",Basketball 🏀
-https://dlstreams.pk/index.php?cat=Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",Boxing 🥊
-https://dlstreams.pk/index.php?cat=Boxing+%F0%9F%A5%8A
-#EXTINF:-1 group-title="Live Streams",Boys High School Basketball 🏀
-https://dlstreams.pk/index.php?cat=Boys+High+School+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",Combat sports 🥋
-https://dlstreams.pk/index.php?cat=Combat+sports+%F0%9F%A5%8B
-#EXTINF:-1 group-title="Live Streams",Contact Us
-https://dlstreams.pk/contact.php
-#EXTINF:-1 group-title="Live Streams",Cricket 🏏
-https://dlstreams.pk/index.php?cat=Cricket+%F0%9F%8F%8F
-#EXTINF:-1 group-title="Live Streams",Cross Country 🎿🏃
-https://dlstreams.pk/index.php?cat=Cross+Country+%F0%9F%8E%BF%F0%9F%8F%83
-#EXTINF:-1 group-title="Live Streams",Cycling 🚴
-https://dlstreams.pk/index.php?cat=Cycling+%F0%9F%9A%B4
-#EXTINF:-1 group-title="Live Streams",Darts 🎯
-https://dlstreams.pk/index.php?cat=Darts+%F0%9F%8E%AF
-#EXTINF:-1 group-title="Live Streams",ECHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=ECHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",England Championship ⚽
-https://dlstreams.pk/index.php?cat=England+Championship+%E2%9A%BD
-#EXTINF:-1 group-title="Live Streams",England League One ⚽
-https://dlstreams.pk/index.php?cat=England+League+One+%E2%9A%BD
-#EXTINF:-1 group-title="Live Streams",Fencing 🤺
-https://dlstreams.pk/index.php?cat=Fencing+%F0%9F%A4%BA
-#EXTINF:-1 group-title="Live Streams",Field Hockey 🏑
-https://dlstreams.pk/index.php?cat=Field+Hockey+%F0%9F%8F%91
-#EXTINF:-1 group-title="Live Streams",Floorball 🏐🥍
-https://dlstreams.pk/index.php?cat=Floorball+%F0%9F%8F%90%F0%9F%A5%8D
-#EXTINF:-1 group-title="Live Streams",Futsal ⚽
-https://dlstreams.pk/index.php?cat=Futsal+%E2%9A%BD
-#EXTINF:-1 group-title="Live Streams",Girls High School Basketball 🏀
-https://dlstreams.pk/index.php?cat=Girls+High+School+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",Golf ⛳
-https://dlstreams.pk/index.php?cat=Golf+%E2%9B%B3
-#EXTINF:-1 group-title="Live Streams",Handball 🤾
-https://dlstreams.pk/index.php?cat=Handball+%F0%9F%A4%BE
-#EXTINF:-1 group-title="Live Streams",HBO Max Events
-https://dlstreams.pk/index.php?cat=HBO+Max+Events
-#EXTINF:-1 group-title="Live Streams",Horse Racing 🏇
-https://dlstreams.pk/index.php?cat=Horse+Racing+%F0%9F%8F%87
-#EXTINF:-1 group-title="Live Streams",Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",KHL/MHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=KHL%2FMHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",Lacrosse (NLL) 🥍
-https://dlstreams.pk/index.php?cat=Lacrosse+%28NLL%29+%F0%9F%A5%8D
-#EXTINF:-1 group-title="Live Streams",League One Volleyball (LOVB) 🏐
-https://dlstreams.pk/index.php?cat=League+One+Volleyball+%28LOVB%29+%F0%9F%8F%90
-#EXTINF:-1 group-title="Live Streams",Men's College Basketball 🏀
-https://dlstreams.pk/index.php?cat=Men%27s+College+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",Men's College Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=Men%27s+College+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",MMA 🥊👊
-https://dlstreams.pk/index.php?cat=MMA+%F0%9F%A5%8A%F0%9F%91%8A
-#EXTINF:-1 group-title="Live Streams",NBA Basketball 🏀
-https://dlstreams.pk/index.php?cat=NBA+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",NBA G League Basketball 🏀
-https://dlstreams.pk/index.php?cat=NBA+G+League+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",NCAAB Basketball 🏀
-https://dlstreams.pk/index.php?cat=NCAAB+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",NHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=NHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",OHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=OHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",PPV Events
-https://dlstreams.pk/index.php?cat=PPV+Events
-#EXTINF:-1 group-title="Live Streams",PWHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=PWHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",Rugby Union 🏉
-https://dlstreams.pk/index.php?cat=Rugby+Union+%F0%9F%8F%89
-#EXTINF:-1 group-title="Live Streams",Sailing ⛵🏄/ Boating 🚤
-https://dlstreams.pk/index.php?cat=Sailing+%E2%9B%B5%F0%9F%8F%84%2F+Boating+%F0%9F%9A%A4
-#EXTINF:-1 group-title="Live Streams",Scottish Premiership ⚽
-https://dlstreams.pk/index.php?cat=Scottish+Premiership+%E2%9A%BD
-#EXTINF:-1 group-title="Live Streams",SHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=SHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",Shooting 🏹🔫🎯
-https://dlstreams.pk/index.php?cat=Shooting+%F0%9F%8F%B9%F0%9F%94%AB%F0%9F%8E%AF
-#EXTINF:-1 group-title="Live Streams",Ski Jumping 🎿
-https://dlstreams.pk/index.php?cat=Ski+Jumping+%F0%9F%8E%BF
-#EXTINF:-1 group-title="Live Streams",Snooker Scottish Open 🎱
-https://dlstreams.pk/index.php?cat=Snooker+Scottish+Open+%F0%9F%8E%B1
-#EXTINF:-1 group-title="Live Streams",Snooker 🎱
-https://dlstreams.pk/index.php?cat=Snooker+%F0%9F%8E%B1
-#EXTINF:-1 group-title="Live Streams",Squash 🎾
-https://dlstreams.pk/index.php?cat=Squash+%F0%9F%8E%BE
-#EXTINF:-1 group-title="Live Streams",Surfing 🏄
-https://dlstreams.pk/index.php?cat=Surfing+%F0%9F%8F%84
-#EXTINF:-1 group-title="Live Streams",Tennis 🎾
-https://dlstreams.pk/index.php?cat=Tennis+%F0%9F%8E%BE
-#EXTINF:-1 group-title="Live Streams",TV Shows 📺
-https://dlstreams.pk/index.php?cat=TV+Shows+%F0%9F%93%BA
-#EXTINF:-1 group-title="Live Streams",Upcoming Events
-https://dlstreams.pk/index.php?cat=Upcoming+Events
-#EXTINF:-1 group-title="Live Streams",USHL Ice Hockey 🏒
-https://dlstreams.pk/index.php?cat=USHL+Ice+Hockey+%F0%9F%8F%92
-#EXTINF:-1 group-title="Live Streams",Volleyball 🏐
-https://dlstreams.pk/index.php?cat=Volleyball+%F0%9F%8F%90
-#EXTINF:-1 group-title="Live Streams",Water Sports 🏊
-https://dlstreams.pk/index.php?cat=Water+Sports+%F0%9F%8F%8A
-#EXTINF:-1 group-title="Live Streams",Webmasters
-https://dlstreams.pk/webmasters.php
-#EXTINF:-1 group-title="Live Streams",Winter Sports 🥌
-https://dlstreams.pk/index.php?cat=Winter+Sports+%F0%9F%A5%8C
-#EXTINF:-1 group-title="Live Streams",Women's College Basketball 🏀
-https://dlstreams.pk/index.php?cat=Women%27s+College+Basketball+%F0%9F%8F%80
-#EXTINF:-1 group-title="Live Streams",Wrestling (AEW) 🤼
-https://dlstreams.pk/index.php?cat=Wrestling+%28AEW%29+%F0%9F%A4%BC
-#EXTINF:-1 group-title="Live Streams | Channels",5 Live Israel
-https://dlstreams.pk/watch.php?id=146
-#EXTINF:-1 group-title="Live Streams | Channels",5Plus Israel
-https://dlstreams.pk/watch.php?id=145
-#EXTINF:-1 group-title="Live Streams | Channels",5Stars Israel
-https://dlstreams.pk/watch.php?id=147
-#EXTINF:-1 group-title="Live Streams | Channels",A Sport PK
-https://dlstreams.pk/watch.php?id=269
-#EXTINF:-1 group-title="Live Streams | Channels",A&amp;E TV USA
-https://dlstreams.pk/watch.php?id=302
-#EXTINF:-1 group-title="Live Streams | Channels",ABC NY USA
-https://dlstreams.pk/watch.php?id=766
-#EXTINF:-1 group-title="Live Streams | Channels",ABC USA
-https://dlstreams.pk/watch.php?id=51
-#EXTINF:-1 group-title="Live Streams | Channels",Altitude USA
-https://dlstreams.pk/watch.php?id=923
-#EXTINF:-1 group-title="Live Streams | Channels",Arena 1 Premium Serbia
-https://dlstreams.pk/watch.php?id=134
-#EXTINF:-1 group-title="Live Streams | Channels",Arena 2 Premium Serbia
-https://dlstreams.pk/watch.php?id=135
-#EXTINF:-1 group-title="Live Streams | Channels",Arena 3 Premium Serbia
-https://dlstreams.pk/watch.php?id=139
-#EXTINF:-1 group-title="Live Streams | Channels",Arena 4 Premium Serbia
-https://dlstreams.pk/watch.php?id=9
-#EXTINF:-1 group-title="Live Streams | Channels",Arena 5 Premium Serbia
-https://dlstreams.pk/watch.php?id=11
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Adrenalin
-https://dlstreams.pk/watch.php?id=260
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 1 Croatia
-https://dlstreams.pk/watch.php?id=432
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 1 Serbia
-https://dlstreams.pk/watch.php?id=429
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 1x2 Serbia
-https://dlstreams.pk/watch.php?id=612
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 2 Croatia
-https://dlstreams.pk/watch.php?id=433
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 2 Serbia
-https://dlstreams.pk/watch.php?id=430
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 3 Croatia
-https://dlstreams.pk/watch.php?id=434
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 3 Serbia
-https://dlstreams.pk/watch.php?id=431
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 4 Croatia
-https://dlstreams.pk/watch.php?id=580
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 4 Serbia
-https://dlstreams.pk/watch.php?id=581
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 5 Serbia
-https://dlstreams.pk/watch.php?id=940
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 6 Serbia
-https://dlstreams.pk/watch.php?id=941
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 7 Serbia
-https://dlstreams.pk/watch.php?id=942
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 8 Serbia
-https://dlstreams.pk/watch.php?id=943
-#EXTINF:-1 group-title="Live Streams | Channels",Arena Sport 9 Serbia
-https://dlstreams.pk/watch.php?id=944
-#EXTINF:-1 group-title="Live Streams | Channels",Arryadia
-https://dlstreams.pk/watch.php?id=164
-#EXTINF:-1 group-title="Live Streams | Channels",Astro Cricket
-https://dlstreams.pk/watch.php?id=370
-#EXTINF:-1 group-title="Live Streams | Channels",Astro Football
-https://dlstreams.pk/watch.php?id=124
-#EXTINF:-1 group-title="Live Streams | Channels",Astro Grandstand
-https://dlstreams.pk/watch.php?id=123
-#EXTINF:-1 group-title="Live Streams | Channels",Astro Premier League
-https://dlstreams.pk/watch.php?id=125
-#EXTINF:-1 group-title="Live Streams | Channels",Astro Premier League 2
-https://dlstreams.pk/watch.php?id=126
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4102
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4108
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4104
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4101
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4113
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5011
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2001
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4106
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5012
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2002
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4107
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4118
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5013
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2003
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4119
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5015
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2005
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4103
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4112
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5014
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2004
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5017
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5016
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2006
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4110
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5018
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2008
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4111
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5019
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2009
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5020
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2010
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5021
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2011
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2012
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4109
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4105
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4120
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4121
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5022
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=2013
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=4116
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5024
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5025
-#EXTINF:-1 group-title="Live Streams | Channels",Backup Stream
-https://dlstreams.pk/watch.php?id=5023
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 1 France
-https://dlstreams.pk/watch.php?id=116
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 1 Turkey
-https://dlstreams.pk/watch.php?id=62
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 1 Turkey
-https://dlstreams.pk/watch.php?id=3091
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 2 France
-https://dlstreams.pk/watch.php?id=117
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 2 Malaysia
-https://dlstreams.pk/watch.php?id=713
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 2 Turkey
-https://dlstreams.pk/watch.php?id=63
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 3 France
-https://dlstreams.pk/watch.php?id=118
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 3 Malaysia
-https://dlstreams.pk/watch.php?id=714
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports 3 Turkey
-https://dlstreams.pk/watch.php?id=64
-#EXTINF:-1 group-title="Live Streams | Channels",beIN SPORTS 5 Turkey
-https://dlstreams.pk/watch.php?id=1010
-#EXTINF:-1 group-title="Live Streams | Channels",beIN SPORTS Australia 1
-https://dlstreams.pk/watch.php?id=491
-#EXTINF:-1 group-title="Live Streams | Channels",beIN SPORTS Australia 2
-https://dlstreams.pk/watch.php?id=492
-#EXTINF:-1 group-title="Live Streams | Channels",beIN SPORTS Australia 3
-https://dlstreams.pk/watch.php?id=493
-#EXTINF:-1 group-title="Live Streams | Channels",beIN SPORTS en Español
-https://dlstreams.pk/watch.php?id=372
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports English
-https://dlstreams.pk/watch.php?id=61
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports English 2
-https://dlstreams.pk/watch.php?id=90
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 1
-https://dlstreams.pk/watch.php?id=91
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 2
-https://dlstreams.pk/watch.php?id=92
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 3
-https://dlstreams.pk/watch.php?id=93
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 4
-https://dlstreams.pk/watch.php?id=94
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 5
-https://dlstreams.pk/watch.php?id=95
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 6
-https://dlstreams.pk/watch.php?id=96
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 7
-https://dlstreams.pk/watch.php?id=97
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 8
-https://dlstreams.pk/watch.php?id=98
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports HD 9
-https://dlstreams.pk/watch.php?id=99
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports Malaysia
-https://dlstreams.pk/watch.php?id=712
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports MAX 10 France
-https://dlstreams.pk/watch.php?id=500
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports MAX 4 France
-https://dlstreams.pk/watch.php?id=494
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports MAX 5 France
-https://dlstreams.pk/watch.php?id=495
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports MAX 6 France
-https://dlstreams.pk/watch.php?id=496
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports MAX 7 France
-https://dlstreams.pk/watch.php?id=497
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports MAX 8 France
-https://dlstreams.pk/watch.php?id=498
-#EXTINF:-1 group-title="Live Streams | Channels",beIN Sports MAX 9 France
-https://dlstreams.pk/watch.php?id=499
-#EXTINF:-1 group-title="Live Streams | Channels",beIN SPORTS USA
-https://dlstreams.pk/watch.php?id=425
-#EXTINF:-1 group-title="Live Streams | Channels",beIN SPORTS Xtra
-https://dlstreams.pk/watch.php?id=100
-#EXTINF:-1 group-title="Live Streams | Channels",Benfica TV
-https://dlstreams.pk/watch.php?id=380
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Extra 1 Poland
-https://dlstreams.pk/watch.php?id=983
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Extra 2 Poland
-https://dlstreams.pk/watch.php?id=984
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Extra 3 Poland
-https://dlstreams.pk/watch.php?id=985
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Extra 5 Poland
-https://dlstreams.pk/watch.php?id=987
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Foot
-https://dlstreams.pk/watch.php?id=463
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ France
-https://dlstreams.pk/watch.php?id=121
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Live 2 France
-https://dlstreams.pk/watch.php?id=208
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Live 3 France
-https://dlstreams.pk/watch.php?id=210
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Live 4 France
-https://dlstreams.pk/watch.php?id=209
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Live 6 France
-https://dlstreams.pk/watch.php?id=110
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport 2 Czechia
-https://dlstreams.pk/watch.php?id=1043
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport 2 Poland
-https://dlstreams.pk/watch.php?id=73
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport 360 France
-https://dlstreams.pk/watch.php?id=464
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport 5 Poland
-https://dlstreams.pk/watch.php?id=75
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport 6 Poland
-https://dlstreams.pk/watch.php?id=14
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport 7 CZ
-https://dlstreams.pk/watch.php?id=1048
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport 8 CZ
-https://dlstreams.pk/watch.php?id=1049
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport CZ
-https://dlstreams.pk/watch.php?id=1020
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport France
-https://dlstreams.pk/watch.php?id=122
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport Poland
-https://dlstreams.pk/watch.php?id=48
-#EXTINF:-1 group-title="Live Streams | Channels",Canal+ Sport SK
-https://dlstreams.pk/watch.php?id=1063
-#EXTINF:-1 group-title="Live Streams | Channels",CBC Sport Azerbaijan
-https://dlstreams.pk/watch.php?id=4
-#EXTINF:-1 group-title="Live Streams | Channels",CBS Sports Golazo
-https://dlstreams.pk/watch.php?id=910
-#EXTINF:-1 group-title="Live Streams | Channels",CBS Sports Golazo
-https://dlstreams.pk/watch.php?id=3007
-#EXTINF:-1 group-title="Live Streams | Channels",CBS Sports Network
-https://dlstreams.pk/watch.php?id=308
-#EXTINF:-1 group-title="Live Streams | Channels",CBS Sports Network
-https://dlstreams.pk/watch.php?id=3008
-#EXTINF:-1 group-title="Live Streams | Channels",CBS USA
-https://dlstreams.pk/watch.php?id=52
-#EXTINF:-1 group-title="Live Streams | Channels",CBSNY USA
-https://dlstreams.pk/watch.php?id=767
-#EXTINF:-1 group-title="Live Streams | Channels",Channel Not Confirmed
-https://dlstreams.pk/watch.php?id=00
-#EXTINF:-1 group-title="Live Streams | Channels",Chicago Sports Network
-https://dlstreams.pk/watch.php?id=776
-#EXTINF:-1 group-title="Live Streams | Channels",CNN USA
-https://dlstreams.pk/watch.php?id=345
-#EXTINF:-1 group-title="Live Streams | Channels",CT Sport CZ
-https://dlstreams.pk/watch.php?id=1033
-#EXTINF:-1 group-title="Live Streams | Channels",CW PIX 11 USA
-https://dlstreams.pk/watch.php?id=280
-#EXTINF:-1 group-title="Live Streams | Channels",CW USA
-https://dlstreams.pk/watch.php?id=300
-#EXTINF:-1 group-title="Live Streams | Channels",Cytavision Sports 1 Cyprus
-https://dlstreams.pk/watch.php?id=911
-#EXTINF:-1 group-title="Live Streams | Channels",Cytavision Sports 3 Cyprus
-https://dlstreams.pk/watch.php?id=913
-#EXTINF:-1 group-title="Live Streams | Channels",Cytavision Sports 4 Cyprus
-https://dlstreams.pk/watch.php?id=914
-#EXTINF:-1 group-title="Live Streams | Channels",Cytavision Sports 5 Cyprus
-https://dlstreams.pk/watch.php?id=915
-#EXTINF:-1 group-title="Live Streams | Channels",Cytavision Sports 6 Cyprus
-https://dlstreams.pk/watch.php?id=916
-#EXTINF:-1 group-title="Live Streams | Channels",Cytavision Sports 7 Cyprus
-https://dlstreams.pk/watch.php?id=917
-#EXTINF:-1 group-title="Live Streams | Channels",Das Erste DE
-https://dlstreams.pk/watch.php?id=739
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Belgium
-https://dlstreams.pk/watch.php?id=151
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Belgium
-https://dlstreams.pk/watch.php?id=3049
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Belgium
-https://dlstreams.pk/watch.php?id=3050
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN IT
-https://dlstreams.pk/watch.php?id=68
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN IT
-https://dlstreams.pk/watch.php?id=3047
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Italia
-https://dlstreams.pk/watch.php?id=159
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Italia
-https://dlstreams.pk/watch.php?id=76
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Italia
-https://dlstreams.pk/watch.php?id=77
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Italia
-https://dlstreams.pk/watch.php?id=86
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN Italia
-https://dlstreams.pk/watch.php?id=105
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN LaLiga
-https://dlstreams.pk/watch.php?id=538
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN PPV
-https://dlstreams.pk/watch.php?id=153
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN PPV
-https://dlstreams.pk/watch.php?id=203
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN PPV
-https://dlstreams.pk/watch.php?id=3009
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN PPV
-https://dlstreams.pk/watch.php?id=155
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN PPV
-https://dlstreams.pk/watch.php?id=156
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN1 DE
-https://dlstreams.pk/watch.php?id=426
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN1 Portugal
-https://dlstreams.pk/watch.php?id=455
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN1 Spain
-https://dlstreams.pk/watch.php?id=445
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN2 DE
-https://dlstreams.pk/watch.php?id=427
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN2 Portugal
-https://dlstreams.pk/watch.php?id=456
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN2 Spain
-https://dlstreams.pk/watch.php?id=446
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN3 Portugal
-https://dlstreams.pk/watch.php?id=457
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN3 Spain
-https://dlstreams.pk/watch.php?id=447
-#EXTINF:-1 group-title="Live Streams | Channels",DAZN4 Portugal
-https://dlstreams.pk/watch.php?id=458
-#EXTINF:-1 group-title="Live Streams | Channels",Diema Sport 2 Bulgaria
-https://dlstreams.pk/watch.php?id=466
-#EXTINF:-1 group-title="Live Streams | Channels",Diema Sport 3 Bulgaria
-https://dlstreams.pk/watch.php?id=467
-#EXTINF:-1 group-title="Live Streams | Channels",Diema Sport Bulgaria
-https://dlstreams.pk/watch.php?id=465
-#EXTINF:-1 group-title="Live Streams | Channels",Digi Sport 1 Romania
-https://dlstreams.pk/watch.php?id=400
-#EXTINF:-1 group-title="Live Streams | Channels",Digi Sport 2 Romania
-https://dlstreams.pk/watch.php?id=401
-#EXTINF:-1 group-title="Live Streams | Channels",Digi Sport 3 Romania
-https://dlstreams.pk/watch.php?id=402
-#EXTINF:-1 group-title="Live Streams | Channels",Digi Sport 4 Romania
-https://dlstreams.pk/watch.php?id=403
-#EXTINF:-1 group-title="Live Streams | Channels",DSports 1 Argentina
-https://dlstreams.pk/watch.php?id=619
-#EXTINF:-1 group-title="Live Streams | Channels",Duna World Hungary
-https://dlstreams.pk/watch.php?id=160
-#EXTINF:-1 group-title="Live Streams | Channels",Eleven Sports 1 Poland
-https://dlstreams.pk/watch.php?id=71
-#EXTINF:-1 group-title="Live Streams | Channels",Eleven Sports 2 Poland
-https://dlstreams.pk/watch.php?id=72
-#EXTINF:-1 group-title="Live Streams | Channels",Eleven Sports 3 Poland
-https://dlstreams.pk/watch.php?id=428
-#EXTINF:-1 group-title="Live Streams | Channels",Eleven Sports 4 Poland
-https://dlstreams.pk/watch.php?id=999
-#EXTINF:-1 group-title="Live Streams | Channels",ERT 2 Greece
-https://dlstreams.pk/watch.php?id=30
-#EXTINF:-1 group-title="Live Streams | Channels",ERT 2 Greece
-https://dlstreams.pk/watch.php?id=774
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN 1 NL
-https://dlstreams.pk/watch.php?id=379
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN 2 NL
-https://dlstreams.pk/watch.php?id=386
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN 2 NL
-https://dlstreams.pk/watch.php?id=3088
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN 3 NL
-https://dlstreams.pk/watch.php?id=888
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN Argentina
-https://dlstreams.pk/watch.php?id=149
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN Brazil
-https://dlstreams.pk/watch.php?id=81
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN Deportes
-https://dlstreams.pk/watch.php?id=375
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN Deportes
-https://dlstreams.pk/watch.php?id=3086
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN Mexico
-https://dlstreams.pk/watch.php?id=925
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN Premium Argentina
-https://dlstreams.pk/watch.php?id=387
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN USA
-https://dlstreams.pk/watch.php?id=44
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN+ USA
-https://dlstreams.pk/watch.php?id=55
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN+ USA
-https://dlstreams.pk/watch.php?id=152
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN+ USA
-https://dlstreams.pk/watch.php?id=202
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN+ USA
-https://dlstreams.pk/watch.php?id=157
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN+ USA
-https://dlstreams.pk/watch.php?id=204
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN+ USA
-https://dlstreams.pk/watch.php?id=205
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN2 Argentina
-https://dlstreams.pk/watch.php?id=150
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN2 Brazil
-https://dlstreams.pk/watch.php?id=82
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN2 Mexico
-https://dlstreams.pk/watch.php?id=926
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN2 USA
-https://dlstreams.pk/watch.php?id=45
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN3 Argentina
-https://dlstreams.pk/watch.php?id=798
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN3 Brazil
-https://dlstreams.pk/watch.php?id=83
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN3 Mexico
-https://dlstreams.pk/watch.php?id=927
-#EXTINF:-1 group-title="Live Streams | Channels",ESPN4 Brazil
-https://dlstreams.pk/watch.php?id=85
-#EXTINF:-1 group-title="Live Streams | Channels",ESPNews
-https://dlstreams.pk/watch.php?id=288
-#EXTINF:-1 group-title="Live Streams | Channels",ESPNU USA
-https://dlstreams.pk/watch.php?id=316
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 1 CZ
-https://dlstreams.pk/watch.php?id=894
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 1 France
-https://dlstreams.pk/watch.php?id=772
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 1 Italy
-https://dlstreams.pk/watch.php?id=878
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 1 Poland
-https://dlstreams.pk/watch.php?id=57
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 1 PT
-https://dlstreams.pk/watch.php?id=903
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 1 Spain
-https://dlstreams.pk/watch.php?id=524
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 1 UK
-https://dlstreams.pk/watch.php?id=41
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 2 CZ
-https://dlstreams.pk/watch.php?id=895
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 2 France
-https://dlstreams.pk/watch.php?id=773
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 2 Greece
-https://dlstreams.pk/watch.php?id=42
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 2 Italy
-https://dlstreams.pk/watch.php?id=879
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 2 Poland
-https://dlstreams.pk/watch.php?id=58
-#EXTINF:-1 group-title="Live Streams | Channels",EuroSport 2 PT
-https://dlstreams.pk/watch.php?id=904
-#EXTINF:-1 group-title="Live Streams | Channels",Eurosport 2 Spain
-https://dlstreams.pk/watch.php?id=525
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1218
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1217
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1216
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1215
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1221
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1220
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1222
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1201
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1202
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1204
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1203
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1206
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1205
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1207
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1208
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1209
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1212
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1211
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1210
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1213
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1214
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1219
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1228
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1223
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1224
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1225
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1226
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1227
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1229
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1230
-#EXTINF:-1 group-title="Live Streams | Channels",Event SD Stream
-https://dlstreams.pk/watch.php?id=1295
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-1
-https://dlstreams.pk/watchextra.php?id=1
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-10
-https://dlstreams.pk/watchextra.php?id=10
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-11
-https://dlstreams.pk/watchextra.php?id=11
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-12
-https://dlstreams.pk/watchextra.php?id=12
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-13
-https://dlstreams.pk/watchextra.php?id=13
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-14
-https://dlstreams.pk/watchextra.php?id=14
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-15
-https://dlstreams.pk/watchextra.php?id=15
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-16
-https://dlstreams.pk/watchextra.php?id=16
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-2
-https://dlstreams.pk/watchextra.php?id=2
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-3
-https://dlstreams.pk/watchextra.php?id=3
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-4
-https://dlstreams.pk/watchextra.php?id=4
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-5
-https://dlstreams.pk/watchextra.php?id=5
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-6
-https://dlstreams.pk/watchextra.php?id=6
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-7
-https://dlstreams.pk/watchextra.php?id=7
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-8
-https://dlstreams.pk/watchextra.php?id=8
-#EXTINF:-1 group-title="Live Streams | Channels",Extra Stream CH-9
-https://dlstreams.pk/watchextra.php?id=9
-#EXTINF:-1 group-title="Live Streams | Channels",FOX Deportes
-https://dlstreams.pk/watch.php?id=643
-#EXTINF:-1 group-title="Live Streams | Channels",Fox PPV
-https://dlstreams.pk/watch.php?id=174
-#EXTINF:-1 group-title="Live Streams | Channels",Fox Soccer Plus
-https://dlstreams.pk/watch.php?id=756
-#EXTINF:-1 group-title="Live Streams | Channels",Fox Sports 1 Argentina
-https://dlstreams.pk/watch.php?id=787
-#EXTINF:-1 group-title="Live Streams | Channels",FOX Sports 1 USA
-https://dlstreams.pk/watch.php?id=39
-#EXTINF:-1 group-title="Live Streams | Channels",Fox Sports 2 Argentina
-https://dlstreams.pk/watch.php?id=788
-#EXTINF:-1 group-title="Live Streams | Channels",Fox Sports 2 USA
-https://dlstreams.pk/watch.php?id=758
-#EXTINF:-1 group-title="Live Streams | Channels",Fox Sports 2 USA
-https://dlstreams.pk/watch.php?id=3082
-#EXTINF:-1 group-title="Live Streams | Channels",FOX USA
-https://dlstreams.pk/watch.php?id=54
-#EXTINF:-1 group-title="Live Streams | Channels",FOXNY USA
-https://dlstreams.pk/watch.php?id=768
-#EXTINF:-1 group-title="Live Streams | Channels",Freeform USA
-https://dlstreams.pk/watch.php?id=301
-#EXTINF:-1 group-title="Live Streams | Channels",GOLF Channel USA
-https://dlstreams.pk/watch.php?id=318
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max
-https://dlstreams.pk/watch.php?id=213
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=214
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=215
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=216
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=217
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=218
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=219
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=220
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=221
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=222
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=224
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=225
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=226
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=227
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=228
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=229
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=230
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=231
-#EXTINF:-1 group-title="Live Streams | Channels",HBO Max UK
-https://dlstreams.pk/watch.php?id=232
-#EXTINF:-1 group-title="Live Streams | Channels",Hub Premier 1
-https://dlstreams.pk/watch.php?id=12
-#EXTINF:-1 group-title="Live Streams | Channels",Hub Premier 2
-https://dlstreams.pk/watch.php?id=24
-#EXTINF:-1 group-title="Live Streams | Channels",Hub Premier 3
-https://dlstreams.pk/watch.php?id=25
-#EXTINF:-1 group-title="Live Streams | Channels",Hub Premier 3
-https://dlstreams.pk/watch.php?id=3003
-#EXTINF:-1 group-title="Live Streams | Channels",Hub Premier 4
-https://dlstreams.pk/watch.php?id=26
-#EXTINF:-1 group-title="Live Streams | Channels",ION USA
-https://dlstreams.pk/watch.php?id=325
-#EXTINF:-1 group-title="Live Streams | Channels",ITV 1 UK
-https://dlstreams.pk/watch.php?id=350
-#EXTINF:-1 group-title="Live Streams | Channels",ITV 1 UK
-https://dlstreams.pk/watch.php?id=3002
-#EXTINF:-1 group-title="Live Streams | Channels",ITV 4 UK
-https://dlstreams.pk/watch.php?id=353
-#EXTINF:-1 group-title="Live Streams | Channels",JOJ Šport SK
-https://dlstreams.pk/watch.php?id=1052
-#EXTINF:-1 group-title="Live Streams | Channels",Kanal 1 Xtra Slovakia
-https://dlstreams.pk/watch.php?id=28
-#EXTINF:-1 group-title="Live Streams | Channels",KHL Prime
-https://dlstreams.pk/watch.php?id=939
-#EXTINF:-1 group-title="Live Streams | Channels",KHL TV
-https://dlstreams.pk/watch.php?id=938
-#EXTINF:-1 group-title="Live Streams | Channels",LALIGA TV Hypermotion
-https://dlstreams.pk/watch.php?id=539
-#EXTINF:-1 group-title="Live Streams | Channels",M+ Baloncesto 2 Spain
-https://dlstreams.pk/watch.php?id=161
-#EXTINF:-1 group-title="Live Streams | Channels",M+ Baloncesto Spain
-https://dlstreams.pk/watch.php?id=212
-#EXTINF:-1 group-title="Live Streams | Channels",M+ LALIGA TV
-https://dlstreams.pk/watch.php?id=84
-#EXTINF:-1 group-title="Live Streams | Channels",M+ Vamos Spain
-https://dlstreams.pk/watch.php?id=521
-#EXTINF:-1 group-title="Live Streams | Channels",M4 Sports Hungary
-https://dlstreams.pk/watch.php?id=265
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 301
-https://dlstreams.pk/watch.php?id=16
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 302
-https://dlstreams.pk/watch.php?id=17
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 303
-https://dlstreams.pk/watch.php?id=19
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 304
-https://dlstreams.pk/watch.php?id=18
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 305
-https://dlstreams.pk/watch.php?id=21
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 306
-https://dlstreams.pk/watch.php?id=20
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 307
-https://dlstreams.pk/watch.php?id=5
-#EXTINF:-1 group-title="Live Streams | Channels",Magenta Sport 308
-https://dlstreams.pk/watch.php?id=22
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 1 Greece
-https://dlstreams.pk/watch.php?id=622
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 2 Greece
-https://dlstreams.pk/watch.php?id=623
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 2 League Greece
-https://dlstreams.pk/watch.php?id=23
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 2 League Greece
-https://dlstreams.pk/watch.php?id=3023
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 3 Greece
-https://dlstreams.pk/watch.php?id=624
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 3 League Greece
-https://dlstreams.pk/watch.php?id=15
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 4 Greece
-https://dlstreams.pk/watch.php?id=625
-#EXTINF:-1 group-title="Live Streams | Channels",MagentaSport 4 League Greece
-https://dlstreams.pk/watch.php?id=27
-#EXTINF:-1 group-title="Live Streams | Channels",Match TV Russia
-https://dlstreams.pk/watch.php?id=127
-#EXTINF:-1 group-title="Live Streams | Channels",Match! Football 1 Russia
-https://dlstreams.pk/watch.php?id=136
-#EXTINF:-1 group-title="Live Streams | Channels",Match! Football 2 Russia
-https://dlstreams.pk/watch.php?id=137
-#EXTINF:-1 group-title="Live Streams | Channels",Match! Football 3 Russia
-https://dlstreams.pk/watch.php?id=138
-#EXTINF:-1 group-title="Live Streams | Channels",MAX Sport 1 Bulgaria
-https://dlstreams.pk/watch.php?id=472
-#EXTINF:-1 group-title="Live Streams | Channels",MAX Sport 1 Croatia
-https://dlstreams.pk/watch.php?id=779
-#EXTINF:-1 group-title="Live Streams | Channels",MAX Sport 1 Croatia
-https://dlstreams.pk/watch.php?id=3070
-#EXTINF:-1 group-title="Live Streams | Channels",MAX Sport 2 Bulgaria
-https://dlstreams.pk/watch.php?id=473
-#EXTINF:-1 group-title="Live Streams | Channels",MAX Sport 3 Bulgaria
-https://dlstreams.pk/watch.php?id=474
-#EXTINF:-1 group-title="Live Streams | Channels",MAX Sport 4 Bulgaria
-https://dlstreams.pk/watch.php?id=475
-#EXTINF:-1 group-title="Live Streams | Channels",MAXSport2 Croatia
-https://dlstreams.pk/watch.php?id=780
-#EXTINF:-1 group-title="Live Streams | Channels",MBC Action
-https://dlstreams.pk/watch.php?id=750
-#EXTINF:-1 group-title="Live Streams | Channels",Monumental Sports Network
-https://dlstreams.pk/watch.php?id=778
-#EXTINF:-1 group-title="Live Streams | Channels",Motowizja Poland
-https://dlstreams.pk/watch.php?id=563
-#EXTINF:-1 group-title="Live Streams | Channels",Movistar Deportes 2 Spain
-https://dlstreams.pk/watch.php?id=438
-#EXTINF:-1 group-title="Live Streams | Channels",Movistar Deportes 3 Spain
-https://dlstreams.pk/watch.php?id=526
-#EXTINF:-1 group-title="Live Streams | Channels",Movistar Deportes Spain
-https://dlstreams.pk/watch.php?id=436
-#EXTINF:-1 group-title="Live Streams | Channels",Movistar Golf
-https://dlstreams.pk/watch.php?id=528
-#EXTINF:-1 group-title="Live Streams | Channels",Movistar Liga de Campeones
-https://dlstreams.pk/watch.php?id=435
-#EXTINF:-1 group-title="Live Streams | Channels",Movistar Plus+
-https://dlstreams.pk/watch.php?id=437
-#EXTINF:-1 group-title="Live Streams | Channels",NBA TV USA
-https://dlstreams.pk/watch.php?id=404
-#EXTINF:-1 group-title="Live Streams | Channels",NBC Sports California
-https://dlstreams.pk/watch.php?id=755
-#EXTINF:-1 group-title="Live Streams | Channels",NBC Universo
-https://dlstreams.pk/watch.php?id=845
-#EXTINF:-1 group-title="Live Streams | Channels",NBC USA
-https://dlstreams.pk/watch.php?id=53
-#EXTINF:-1 group-title="Live Streams | Channels",NBCNY USA
-https://dlstreams.pk/watch.php?id=769
-#EXTINF:-1 group-title="Live Streams | Channels",NESN USA
-https://dlstreams.pk/watch.php?id=762
-#EXTINF:-1 group-title="Live Streams | Channels",NHL Gamecenter
-https://dlstreams.pk/watch.php?id=3004
-#EXTINF:-1 group-title="Live Streams | Channels",NHL Network
-https://dlstreams.pk/watch.php?id=663
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 1 CZ
-https://dlstreams.pk/watch.php?id=1021
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 2 CZ
-https://dlstreams.pk/watch.php?id=1022
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 3 CZ
-https://dlstreams.pk/watch.php?id=1023
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 3 SK
-https://dlstreams.pk/watch.php?id=1060
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 4 CZ
-https://dlstreams.pk/watch.php?id=1024
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 4 SK
-https://dlstreams.pk/watch.php?id=1061
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 5 CZ
-https://dlstreams.pk/watch.php?id=1025
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 5 SK
-https://dlstreams.pk/watch.php?id=1062
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport 6 CZ
-https://dlstreams.pk/watch.php?id=1026
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport Bulgaria
-https://dlstreams.pk/watch.php?id=468
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sport Bulgaria
-https://dlstreams.pk/watch.php?id=3024
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports 1 Greece
-https://dlstreams.pk/watch.php?id=631
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports 2 Greece
-https://dlstreams.pk/watch.php?id=632
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports 3 Greece
-https://dlstreams.pk/watch.php?id=633
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports 4 Greece
-https://dlstreams.pk/watch.php?id=634
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports 5 Greece
-https://dlstreams.pk/watch.php?id=635
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports 6 Greece
-https://dlstreams.pk/watch.php?id=636
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports Premier League
-https://dlstreams.pk/watch.php?id=599
-#EXTINF:-1 group-title="Live Streams | Channels",Nova Sports Start Greece
-https://dlstreams.pk/watch.php?id=637
-#EXTINF:-1 group-title="Live Streams | Channels",NovaSports Prime GR
-https://dlstreams.pk/watch.php?id=638
-#EXTINF:-1 group-title="Live Streams | Channels",Oneplay Sport 2 CZ
-https://dlstreams.pk/watch.php?id=1028
-#EXTINF:-1 group-title="Live Streams | Channels",OWN USA
-https://dlstreams.pk/watch.php?id=331
-#EXTINF:-1 group-title="Live Streams | Channels",Oxygen True Crime
-https://dlstreams.pk/watch.php?id=332
-#EXTINF:-1 group-title="Live Streams | Channels",Paramount+
-https://dlstreams.pk/watch.php?id=198
-#EXTINF:-1 group-title="Live Streams | Channels",Paramount+
-https://dlstreams.pk/watch.php?id=199
-#EXTINF:-1 group-title="Live Streams | Channels",Paramount+
-https://dlstreams.pk/watch.php?id=59
-#EXTINF:-1 group-title="Live Streams | Channels",Peacock USA
-https://dlstreams.pk/watch.php?id=158
-#EXTINF:-1 group-title="Live Streams | Channels",Peacock USA
-https://dlstreams.pk/watch.php?id=200
-#EXTINF:-1 group-title="Live Streams | Channels",Polsat Sport 1 Poland
-https://dlstreams.pk/watch.php?id=47
-#EXTINF:-1 group-title="Live Streams | Channels",Polsat Sport 3 Poland
-https://dlstreams.pk/watch.php?id=129
-#EXTINF:-1 group-title="Live Streams | Channels",Polsat Sport Extra 2 Poland
-https://dlstreams.pk/watch.php?id=994
-#EXTINF:-1 group-title="Live Streams | Channels",Polsat Sport Extra 3 Poland
-https://dlstreams.pk/watch.php?id=995
-#EXTINF:-1 group-title="Live Streams | Channels",Polsat Sport Extra 4 Poland
-https://dlstreams.pk/watch.php?id=996
-#EXTINF:-1 group-title="Live Streams | Channels",Polsat Sport Premium 2 Poland
-https://dlstreams.pk/watch.php?id=992
-#EXTINF:-1 group-title="Live Streams | Channels",Porto Canal Portugal
-https://dlstreams.pk/watch.php?id=718
-#EXTINF:-1 group-title="Live Streams | Channels",Premier Sports 1 Ireland
-https://dlstreams.pk/watch.php?id=771
-#EXTINF:-1 group-title="Live Streams | Channels",Premier Sports 2 Ireland
-https://dlstreams.pk/watch.php?id=799
-#EXTINF:-1 group-title="Live Streams | Channels",Prima Sport 1 Romania
-https://dlstreams.pk/watch.php?id=583
-#EXTINF:-1 group-title="Live Streams | Channels",Prima Sport 2 Romania
-https://dlstreams.pk/watch.php?id=584
-#EXTINF:-1 group-title="Live Streams | Channels",Prima Sport 3 Romania
-https://dlstreams.pk/watch.php?id=585
-#EXTINF:-1 group-title="Live Streams | Channels",Prima Sport 4 Romania
-https://dlstreams.pk/watch.php?id=586
-#EXTINF:-1 group-title="Live Streams | Channels",PTV Sports
-https://dlstreams.pk/watch.php?id=450
-#EXTINF:-1 group-title="Live Streams | Channels",Racing TV UK
-https://dlstreams.pk/watch.php?id=555
-#EXTINF:-1 group-title="Live Streams | Channels",Rally TV
-https://dlstreams.pk/watch.php?id=607
-#EXTINF:-1 group-title="Live Streams | Channels",RDS 2 CA
-https://dlstreams.pk/watch.php?id=840
-#EXTINF:-1 group-title="Live Streams | Channels",RDS CA
-https://dlstreams.pk/watch.php?id=839
-#EXTINF:-1 group-title="Live Streams | Channels",Reelz USA
-https://dlstreams.pk/watch.php?id=293
-#EXTINF:-1 group-title="Live Streams | Channels",RMC Sport 1 France
-https://dlstreams.pk/watch.php?id=119
-#EXTINF:-1 group-title="Live Streams | Channels",RMC Sport 2 France
-https://dlstreams.pk/watch.php?id=120
-#EXTINF:-1 group-title="Live Streams | Channels",RTSH Sport Albania
-https://dlstreams.pk/watch.php?id=201
-#EXTINF:-1 group-title="Live Streams | Channels",RTVS Sport SK
-https://dlstreams.pk/watch.php?id=1059
-#EXTINF:-1 group-title="Live Streams | Channels",SEC Network USA
-https://dlstreams.pk/watch.php?id=385
-#EXTINF:-1 group-title="Live Streams | Channels",Sky One USA
-https://dlstreams.pk/watch.php?id=708
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 1 NZ
-https://dlstreams.pk/watch.php?id=588
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 2 NZ
-https://dlstreams.pk/watch.php?id=589
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 251 Italia
-https://dlstreams.pk/watch.php?id=871
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 252 Italia
-https://dlstreams.pk/watch.php?id=872
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 253 Italia
-https://dlstreams.pk/watch.php?id=873
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 254 Italia
-https://dlstreams.pk/watch.php?id=874
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 255 Italia
-https://dlstreams.pk/watch.php?id=163
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 256 Italia
-https://dlstreams.pk/watch.php?id=162
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 3 NZ
-https://dlstreams.pk/watch.php?id=590
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 4 NZ
-https://dlstreams.pk/watch.php?id=591
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 5 NZ
-https://dlstreams.pk/watch.php?id=592
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 6 NZ
-https://dlstreams.pk/watch.php?id=593
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 7 NZ
-https://dlstreams.pk/watch.php?id=594
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport 8 NZ
-https://dlstreams.pk/watch.php?id=595
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Arena IT
-https://dlstreams.pk/watch.php?id=462
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Austria 1
-https://dlstreams.pk/watch.php?id=559
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 1
-https://dlstreams.pk/watch.php?id=558
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 1
-https://dlstreams.pk/watch.php?id=3011
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 2
-https://dlstreams.pk/watch.php?id=946
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 2
-https://dlstreams.pk/watch.php?id=3012
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 3
-https://dlstreams.pk/watch.php?id=947
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 3
-https://dlstreams.pk/watch.php?id=3013
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 4
-https://dlstreams.pk/watch.php?id=948
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 4
-https://dlstreams.pk/watch.php?id=3014
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 5
-https://dlstreams.pk/watch.php?id=949
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 5
-https://dlstreams.pk/watch.php?id=3015
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Bundesliga 7
-https://dlstreams.pk/watch.php?id=6
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Calcio IT
-https://dlstreams.pk/watch.php?id=870
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Calcio IT
-https://dlstreams.pk/watch.php?id=3046
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Max IT
-https://dlstreams.pk/watch.php?id=460
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Mix DE
-https://dlstreams.pk/watch.php?id=557
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Premier League DE
-https://dlstreams.pk/watch.php?id=13
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Select NZ
-https://dlstreams.pk/watch.php?id=587
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Tennis Italy
-https://dlstreams.pk/watch.php?id=576
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Top Event DE
-https://dlstreams.pk/watch.php?id=556
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sport Uno IT
-https://dlstreams.pk/watch.php?id=461
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Cricket UK
-https://dlstreams.pk/watch.php?id=65
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports F1 UK
-https://dlstreams.pk/watch.php?id=60
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Football UK
-https://dlstreams.pk/watch.php?id=35
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Golf DE
-https://dlstreams.pk/watch.php?id=785
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Golf UK
-https://dlstreams.pk/watch.php?id=70
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Main Event
-https://dlstreams.pk/watch.php?id=38
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Mix UK
-https://dlstreams.pk/watch.php?id=449
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports NFL UK
-https://dlstreams.pk/watch.php?id=37
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Premier League UK
-https://dlstreams.pk/watch.php?id=130
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Racing UK
-https://dlstreams.pk/watch.php?id=554
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Tennis Germany
-https://dlstreams.pk/watch.php?id=884
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports Tennis UK
-https://dlstreams.pk/watch.php?id=46
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=106
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=3061
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=107
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=3069
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=108
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=109
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=165
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=166
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=3010
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=167
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=168
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=169
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=170
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=3006
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=171
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=172
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=176
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=177
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=178
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=179
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=180
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=181
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=182
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=173
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=183
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=184
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=185
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=186
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=187
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=188
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=189
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=190
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+
-https://dlstreams.pk/watch.php?id=191
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+ UK
-https://dlstreams.pk/watch.php?id=36
-#EXTINF:-1 group-title="Live Streams | Channels",Sky Sports+ UK
-https://dlstreams.pk/watch.php?id=3031
-#EXTINF:-1 group-title="Live Streams | Channels",SONY TEN 2 HD
-https://dlstreams.pk/watch.php?id=886
-#EXTINF:-1 group-title="Live Streams | Channels",SONY TEN 3 HD
-https://dlstreams.pk/watch.php?id=887
-#EXTINF:-1 group-title="Live Streams | Channels",Spectrum SportsNet USA
-https://dlstreams.pk/watch.php?id=982
-#EXTINF:-1 group-title="Live Streams | Channels",SPFL Feed
-https://dlstreams.pk/watch.php?id=192
-#EXTINF:-1 group-title="Live Streams | Channels",SPFL Feed
-https://dlstreams.pk/watch.php?id=193
-#EXTINF:-1 group-title="Live Streams | Channels",SPFL Feed
-https://dlstreams.pk/watch.php?id=194
-#EXTINF:-1 group-title="Live Streams | Channels",SPFL Feed
-https://dlstreams.pk/watch.php?id=195
-#EXTINF:-1 group-title="Live Streams | Channels",V Sport 1
-https://dlstreams.pk/watch.php?id=1
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 1 CZ
-https://dlstreams.pk/watch.php?id=1034
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 1 Hungary
-https://dlstreams.pk/watch.php?id=196
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 1 Israel
-https://dlstreams.pk/watch.php?id=140
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 2 CZ
-https://dlstreams.pk/watch.php?id=1035
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 2 Israel
-https://dlstreams.pk/watch.php?id=141
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 3 Israel
-https://dlstreams.pk/watch.php?id=142
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 4 Israel
-https://dlstreams.pk/watch.php?id=143
-#EXTINF:-1 group-title="Live Streams | Channels",Sport 5 Israel
-https://dlstreams.pk/watch.php?id=144
-#EXTINF:-1 group-title="Live Streams | Channels",Sport en France
-https://dlstreams.pk/watch.php?id=965
-#EXTINF:-1 group-title="Live Streams | Channels",V Sport Extra
-https://dlstreams.pk/watch.php?id=3
-#EXTINF:-1 group-title="Live Streams | Channels",V Sport Extra
-https://dlstreams.pk/watch.php?id=3068
-#EXTINF:-1 group-title="Live Streams | Channels",V Sport Football
-https://dlstreams.pk/watch.php?id=2
-#EXTINF:-1 group-title="Live Streams | Channels",V Sport Golf
-https://dlstreams.pk/watch.php?id=937
-#EXTINF:-1 group-title="Live Streams | Channels",Sport KLUB Golf Croatia
-https://dlstreams.pk/watch.php?id=710
-#EXTINF:-1 group-title="Live Streams | Channels",V Sport Premium
-https://dlstreams.pk/watch.php?id=572
-#EXTINF:-1 group-title="Live Streams | Channels",Sport TV1 Portugal
-https://dlstreams.pk/watch.php?id=49
-#EXTINF:-1 group-title="Live Streams | Channels",Sport TV2 Portugal
-https://dlstreams.pk/watch.php?id=74
-#EXTINF:-1 group-title="Live Streams | Channels",Sport TV2 Portugal
-https://dlstreams.pk/watch.php?id=3021
-#EXTINF:-1 group-title="Live Streams | Channels",Sport TV3 Portugal
-https://dlstreams.pk/watch.php?id=454
-#EXTINF:-1 group-title="Live Streams | Channels",Sport TV4 Portugal
-https://dlstreams.pk/watch.php?id=289
-#EXTINF:-1 group-title="Live Streams | Channels",Sport TV6 Portugal
-https://dlstreams.pk/watch.php?id=291
-#EXTINF:-1 group-title="Live Streams | Channels",Sport1 DE
-https://dlstreams.pk/watch.php?id=641
-#EXTINF:-1 group-title="Live Streams | Channels",Sportdigital FUSSBALL
-https://dlstreams.pk/watch.php?id=571
-#EXTINF:-1 group-title="Live Streams | Channels",Sportklub 2 Croatia
-https://dlstreams.pk/watch.php?id=102
-#EXTINF:-1 group-title="Live Streams | Channels",Sportklub 2 Slovenia
-https://dlstreams.pk/watch.php?id=211
-#EXTINF:-1 group-title="Live Streams | Channels",Sportklub 4 Croatia
-https://dlstreams.pk/watch.php?id=104
-#EXTINF:-1 group-title="Live Streams | Channels",Sportklub 9 Croatia
-https://dlstreams.pk/watch.php?id=197
-#EXTINF:-1 group-title="Live Streams | Channels",Sportsnet 360
-https://dlstreams.pk/watch.php?id=409
-#EXTINF:-1 group-title="Live Streams | Channels",Sportsnet East
-https://dlstreams.pk/watch.php?id=408
-#EXTINF:-1 group-title="Live Streams | Channels",Sportsnet One
-https://dlstreams.pk/watch.php?id=411
-#EXTINF:-1 group-title="Live Streams | Channels",Sportsnet Ontario
-https://dlstreams.pk/watch.php?id=406
-#EXTINF:-1 group-title="Live Streams | Channels",Sportsnet West
-https://dlstreams.pk/watch.php?id=407
-#EXTINF:-1 group-title="Live Streams | Channels",Sportsnet World
-https://dlstreams.pk/watch.php?id=410
-#EXTINF:-1 group-title="Live Streams | Channels",Sportv3 Brazil
-https://dlstreams.pk/watch.php?id=80
-#EXTINF:-1 group-title="Live Streams | Channels",SRF zwei
-https://dlstreams.pk/watch.php?id=439
-#EXTINF:-1 group-title="Live Streams | Channels",StarzPlay CricLife 1 HD
-https://dlstreams.pk/watch.php?id=284
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Action
-https://dlstreams.pk/watch.php?id=420
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Cricket
-https://dlstreams.pk/watch.php?id=368
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Football
-https://dlstreams.pk/watch.php?id=56
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Golf
-https://dlstreams.pk/watch.php?id=422
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Grandstand
-https://dlstreams.pk/watch.php?id=412
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Laliga
-https://dlstreams.pk/watch.php?id=415
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Motorsport
-https://dlstreams.pk/watch.php?id=424
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Premier League
-https://dlstreams.pk/watch.php?id=414
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport PSL
-https://dlstreams.pk/watch.php?id=413
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Rugby
-https://dlstreams.pk/watch.php?id=421
-#EXTINF:-1 group-title="Live Streams | Channels",SuperSport Tennis
-https://dlstreams.pk/watch.php?id=423
-#EXTINF:-1 group-title="Live Streams | Channels",SVT2 Sweden
-https://dlstreams.pk/watch.php?id=207
-#EXTINF:-1 group-title="Live Streams | Channels",T Sports BD
-https://dlstreams.pk/watch.php?id=270
-#EXTINF:-1 group-title="Live Streams | Channels",TBS USA
-https://dlstreams.pk/watch.php?id=336
-#EXTINF:-1 group-title="Live Streams | Channels",Teledeporte Spain
-https://dlstreams.pk/watch.php?id=529
-#EXTINF:-1 group-title="Live Streams | Channels",Telemundo
-https://dlstreams.pk/watch.php?id=131
-#EXTINF:-1 group-title="Live Streams | Channels",Ten Sports PK
-https://dlstreams.pk/watch.php?id=741
-#EXTINF:-1 group-title="Live Streams | Channels",Tennis Channel
-https://dlstreams.pk/watch.php?id=40
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sport 1
-https://dlstreams.pk/watch.php?id=31
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sports 1 UK
-https://dlstreams.pk/watch.php?id=3001
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sports 2 UK
-https://dlstreams.pk/watch.php?id=32
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sports 3 UK
-https://dlstreams.pk/watch.php?id=33
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sports 4 UK
-https://dlstreams.pk/watch.php?id=34
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sports 5 UK
-https://dlstreams.pk/watch.php?id=614
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sports 6 UK
-https://dlstreams.pk/watch.php?id=615
-#EXTINF:-1 group-title="Live Streams | Channels",TNT Sports Argentina
-https://dlstreams.pk/watch.php?id=388
-#EXTINF:-1 group-title="Live Streams | Channels",TNT USA
-https://dlstreams.pk/watch.php?id=338
-#EXTINF:-1 group-title="Live Streams | Channels",Triller TV
-https://dlstreams.pk/watch.php?id=175
-#EXTINF:-1 group-title="Live Streams | Channels",TRT Spor Turkey
-https://dlstreams.pk/watch.php?id=889
-#EXTINF:-1 group-title="Live Streams | Channels",TRT Turkey
-https://dlstreams.pk/watch.php?id=29
-#EXTINF:-1 group-title="Live Streams | Channels",truTV USA
-https://dlstreams.pk/watch.php?id=341
-#EXTINF:-1 group-title="Live Streams | Channels",TSN1
-https://dlstreams.pk/watch.php?id=111
-#EXTINF:-1 group-title="Live Streams | Channels",TSN2
-https://dlstreams.pk/watch.php?id=112
-#EXTINF:-1 group-title="Live Streams | Channels",TSN3
-https://dlstreams.pk/watch.php?id=113
-#EXTINF:-1 group-title="Live Streams | Channels",TSN4
-https://dlstreams.pk/watch.php?id=114
-#EXTINF:-1 group-title="Live Streams | Channels",TSN5 CA
-https://dlstreams.pk/watch.php?id=115
-#EXTINF:-1 group-title="Live Streams | Channels",TV2 Denmark
-https://dlstreams.pk/watch.php?id=817
-#EXTINF:-1 group-title="Live Streams | Channels",TV2 Sport 2 Norway
-https://dlstreams.pk/watch.php?id=666
-#EXTINF:-1 group-title="Live Streams | Channels",TV2 Sport Denmark
-https://dlstreams.pk/watch.php?id=810
-#EXTINF:-1 group-title="Live Streams | Channels",TV2 Sport Norway
-https://dlstreams.pk/watch.php?id=812
-#EXTINF:-1 group-title="Live Streams | Channels",TV2 Sport X Denmark
-https://dlstreams.pk/watch.php?id=808
-#EXTINF:-1 group-title="Live Streams | Channels",TV3 MAX Denmark
-https://dlstreams.pk/watch.php?id=223
-#EXTINF:-1 group-title="Live Streams | Channels",TV3 Sport Denmark
-https://dlstreams.pk/watch.php?id=809
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Fotball
-https://dlstreams.pk/watch.php?id=747
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Hockey Sweden
-https://dlstreams.pk/watch.php?id=700
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Hockey Sweden
-https://dlstreams.pk/watch.php?id=3065
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sport Live 1 Sweden
-https://dlstreams.pk/watch.php?id=703
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sport Live 2 Sweden
-https://dlstreams.pk/watch.php?id=704
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sport Live 2 Sweden
-https://dlstreams.pk/watch.php?id=3062
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sport Live 3 Sweden
-https://dlstreams.pk/watch.php?id=705
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sport Live 3 Sweden
-https://dlstreams.pk/watch.php?id=3063
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sport Live 4 Sweden
-https://dlstreams.pk/watch.php?id=706
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sport Live 4 Sweden
-https://dlstreams.pk/watch.php?id=3064
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sportkanalen
-https://dlstreams.pk/watch.php?id=707
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Sportkanalen Sweden
-https://dlstreams.pk/watch.php?id=3066
-#EXTINF:-1 group-title="Live Streams | Channels",TV4 Tennis
-https://dlstreams.pk/watch.php?id=701
-#EXTINF:-1 group-title="Live Streams | Channels",TVA Sports
-https://dlstreams.pk/watch.php?id=833
-#EXTINF:-1 group-title="Live Streams | Channels",TVP Sport Poland
-https://dlstreams.pk/watch.php?id=128
-#EXTINF:-1 group-title="Live Streams | Channels",TyC Sports Argentina
-https://dlstreams.pk/watch.php?id=746
-#EXTINF:-1 group-title="Live Streams | Channels",UFC Fight Pass
-https://dlstreams.pk/watch.php?id=154
-#EXTINF:-1 group-title="Live Streams | Channels",USA Network
-https://dlstreams.pk/watch.php?id=343
-#EXTINF:-1 group-title="Live Streams | Channels",Viaplay Sport News Denmark
-https://dlstreams.pk/watch.php?id=806
-#EXTINF:-1 group-title="Live Streams | Channels",Viaplay Sports 1 UK
-https://dlstreams.pk/watch.php?id=451
-#EXTINF:-1 group-title="Live Streams | Channels",Viaplay Sports 2 UK
-https://dlstreams.pk/watch.php?id=550
-#EXTINF:-1 group-title="Live Streams | Channels",VICE TV USA
-https://dlstreams.pk/watch.php?id=659
-#EXTINF:-1 group-title="Live Streams | Channels",Willow 2 Cricket
-https://dlstreams.pk/watch.php?id=598
-#EXTINF:-1 group-title="Live Streams | Channels",Willow Cricket
-https://dlstreams.pk/watch.php?id=346
-#EXTINF:-1 group-title="Live Streams | Channels",Win+ Futbol
-https://dlstreams.pk/watch.php?id=392
-#EXTINF:-1 group-title="Live Streams | Channels",YES USA
-https://dlstreams.pk/watch.php?id=763
-#EXTINF:-1 group-title="Live Streams | Channels",Ziggo Sport 2 NL
-https://dlstreams.pk/watch.php?id=398
-#EXTINF:-1 group-title="Live Streams | Channels",Ziggo Sport 3 NL
-https://dlstreams.pk/watch.php?id=919
-#EXTINF:-1 group-title="Live Streams | Channels",Ziggo Sport 4 NL
-https://dlstreams.pk/watch.php?id=396
-#EXTINF:-1 group-title="Live Streams | Channels",Ziggo Sport 6 NL
-https://dlstreams.pk/watch.php?id=901
-#EXTINF:-1 group-title="Live Streams | Channels",Ziggo Sport NL
-https://dlstreams.pk/watch.php?id=393
-#EXTINF:-1 group-title="Live Streams | Channels",ZONA DAZN Italy
-https://dlstreams.pk/watch.php?id=877
-#EXTINF:-1 group-title="Live Streams | Channels",Zona Serie B
-https://dlstreams.pk/watch.php?id=69
-#EXTINF:-1 group-title="Live Streams | Channels",ŠTV 1 Slovenia
-https://dlstreams.pk/watch.php?id=8
-#EXTINF:-1 group-title="Live Streams | Channels",ŠTV 2 Slovenia
-https://dlstreams.pk/watch.php?id=10
-#EXTINF:-1 group-title="Live Streams | Channels",ŠTV 3 Slovenia
-https://dlstreams.pk/watch.php?id=7
-#EXTINF:-1 group-title="Live Streams | Channels",МАТЧ! Igra Russia
-https://dlstreams.pk/watch.php?id=206
-#EXTINF:-1 group-title="Live Streams | Channels",МАТЧ! БОЕЦ Russia
-https://dlstreams.pk/watch.php?id=395
-#EXTINF:-1 group-title="Live TV Channels",Boxing
-https://new.thetvapp.plus/watch/boxing-streams
-#EXTINF:-1 group-title="Live TV Channels",boxing
-https://thetvapp.plus/watch/boxing-streams
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB Cortland Red Dragons vs Baldwin Wallace Yellow Jackets 12:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/baldwin-wallace-yellow-jackets-cortland-red-dragons/9620262120
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB Ferris State Bulldogs vs Harding Bisons 4:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/ferris-state-bulldogs-harding-bisons/9619645616
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB Miami Hurricanes vs Texas Tech 7:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/miami-hurricanes-texas-tech-red-raiders/9619628648
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB Montana State vs Stephen F. Austin 8:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/montana-state-bobcats-stephen-austin-lumberjacks/9619639960
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB South Dakota State vs South Dakota 4:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/south-dakota-coyotes-south-dakota-state/9619634304
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB Tennessee vs Iowa 12:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/tennessee-volunteers-iowa-hawkeyes/9619617336
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB Texas vs Boise St 3:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/texas-longhorns-boise-state-broncos/9619622992
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108948.webp" group-title="Live TV Channels",CFB UW-Whitewater Warhawks vs Wheaton Thunder 3:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/cfb/wheaton-thunder-uw-whitewater-warhawks/9620267776
-#EXTINF:-1 group-title="Live TV Channels",college basketball
-https://thetvapp.plus/watch/ncaab-streams
-#EXTINF:-1 group-title="Live TV Channels",college football
-https://thetvapp.plus/watch/cfb-streams
-#EXTINF:-1 group-title="Live TV Channels",F1
-https://new.thetvapp.plus/watch/f1-streams
-#EXTINF:-1 group-title="Live TV Channels",Formula 1
-https://thetvapp.plus/watch/f1-streams
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/36.webp" group-title="Live TV Channels",LaLiga Sevilla vs Real Racing Club 8:00 AM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/laliga/real-racing-club-sevilla/9645736744
-#EXTINF:-1 group-title="Live TV Channels",MLB
-https://new.thetvapp.plus/watch/mlb-streams
-#EXTINF:-1 group-title="Live TV Channels",MLB events
-https://thetvapp.plus/watch/mlb-streams
-#EXTINF:-1 group-title="Live TV Channels",MMA
-https://new.thetvapp.plus/watch/mma-streams
-#EXTINF:-1 group-title="Live TV Channels",MMA
-https://thetvapp.plus/watch/mma-streams
-#EXTINF:-1 group-title="Live TV Channels",NBA
-https://new.thetvapp.plus/watch/nba-streams
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/177.webp" group-title="Live TV Channels",NBA Atlanta Hawks vs Orlando Magic 7:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nba/orlando-magic-atlanta-hawks/9570246112
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/177.webp" group-title="Live TV Channels",NBA Charlotte Hornets vs Portland Trail Blazers 6:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nba/charlotte-hornets-portland-trail-blazers/9570240456
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/177.webp" group-title="Live TV Channels",NBA Dallas Mavericks vs Chicago Bulls 8:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nba/dallas-mavericks-chicago-bulls/9570251768
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/177.webp" group-title="Live TV Channels",NBA Denver Nuggets vs Los Angeles Lakers 9:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nba/los-angeles-lakers-denver-nuggets/9570257424
-#EXTINF:-1 group-title="Live TV Channels",NBA schedule
-https://thetvapp.plus/watch/nba-streams
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Arizona Wildcats vs Arkansas Razorbacks 6:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/arkansas-razorbacks-arizona-wildcats/9574855752
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Auburn Tigers vs Wisconsin Badgers 4:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/auburn-tigers-wisconsin-badgers/9574691728
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Butler Bulldogs vs Georgia Tech Yellow Jackets 3:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/georgia-tech-yellow-jackets-butler-bulldogs/9574635168
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Cincinnati Bearcats vs Clemson Tigers 9:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/cincinnati-bearcats-clemson-tigers/9574912312
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Fresno State Bulldogs vs Sacramento State Hornets 4:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/sacramento-state-hornets-fresno-state-bulldogs/9574731320
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men George Washington Revolutionaries vs San Francisco Dons 6:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/george-washington-revolutionaries-san-francisco-dons/9574833128
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Georgetown Hoyas vs Seton Hall Pirates 12:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/seton-hall-pirates-georgetown-hoyas/9574465488
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Marquette Golden Eagles vs Xavier Musketeers 6:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/xavier-musketeers-marquette-golden-eagles/9574861408
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Maryland Terrapins vs South Carolina Gamecocks 1:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/south-carolina-gamecocks-maryland-terrapins/9574499424
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Mississippi Rebels vs North Carolina State Wolfpack 7:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/mississippi-rebels-north-carolina-state-wolfpack/9574867064
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Purdue Boilermakers vs Colorado Buffaloes 5:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/colorado-buffaloes-purdue-boilermakers/9574816160
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men San Diego State Aztecs vs Brigham Young Cougars 10:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/san-diego-state-aztecs-brigham-young-cougars/9574923624
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Texas State Bobcats vs Texas Southern Tigers 2:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/texas-southern-tigers-texas-state-bobcats/9574618200
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Tulsa Golden Hurricane vs Utah State Aggies 8:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/tulsa-golden-hurricane-utah-state-aggies/9574906656
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men UCLA Bruins vs Quinnipiac Bobcats 4:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/quinnipiac-bobcats-ucla-bruins/9574770912
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Wake Forest Demon Deacons vs West Virginia Mountaineers 3:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/wake-forest-demon-deacons-west-virginia-mountaineers/9574686072
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/698.webp" group-title="Live TV Channels",NCAA Men Washington Huskies vs Baylor Bears 10:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa/baylor-bears-washington-huskies/9574929280
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/7557.webp" group-title="Live TV Channels",NCAA Women Michigan State Spartans vs Gonzaga Bulldogs 2:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa-women/gonzaga-bulldogs-michigan-state-spartans/9575658904
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/7557.webp" group-title="Live TV Channels",NCAA Women Texas Longhorns vs Duke Blue Devils 6:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa-women/duke-blue-devils-texas-longhorns/9575879488
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/7557.webp" group-title="Live TV Channels",NCAA Women UCLA Bruins vs South Carolina Gamecocks 8:30 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/ncaa-women/ucla-bruins-south-carolina-gamecocks/9575890800
-#EXTINF:-1 group-title="Live TV Channels",NCAAB
-https://new.thetvapp.plus/watch/ncaab-streams
-#EXTINF:-1 group-title="Live TV Channels",NCAAF
-https://new.thetvapp.plus/watch/cfb-streams
-#EXTINF:-1 group-title="Live TV Channels",NFL
-https://new.thetvapp.plus/watch/nfl-streams
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/108947.webp" group-title="Live TV Channels",NFL Buffalo Bills vs Chicago Bears 8:20 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nfl/buffalo-bills-chicago-bears/8706642784
-#EXTINF:-1 group-title="Live TV Channels",NFL events
-https://thetvapp.plus/watch/nfl-streams
-#EXTINF:-1 group-title="Live TV Channels",NHL
-https://new.thetvapp.plus/watch/nhl-streams
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/142.webp" group-title="Live TV Channels",NHL Columbus Blue Jackets vs Los Angeles Kings 7:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nhl/los-angeles-kings-columbus-blue-jackets/8615451096
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/142.webp" group-title="Live TV Channels",NHL Minnesota Wild vs Montréal Canadiens 7:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nhl/montreal-canadiens-minnesota-wild/8615456752
-#EXTINF:-1 group-title="Live TV Channels",NHL schedule
-https://thetvapp.plus/watch/nhl-streams
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/142.webp" group-title="Live TV Channels",NHL Toronto Maple Leafs vs Tampa Bay Lightning 7:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nhl/tampa-bay-lightning-toronto-maple-leafs/8615462408
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/142.webp" group-title="Live TV Channels",NHL Vancouver Canucks vs San Jose Sharks 10:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nhl/san-jose-sharks-vancouver-canucks/8615479376
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/142.webp" group-title="Live TV Channels",NHL Washington Capitals vs St. Louis Blues 7:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nhl/st-louis-blues-washington-capitals/8615468064
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/142.webp" group-title="Live TV Channels",NHL Winnipeg Jets vs Dallas Stars 7:00 PM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/nhl/dallas-stars-winnipeg-jets/8615473720
-#EXTINF:-1 tvg-logo="https://scdnmain.net/assets/tournament/1.webp" group-title="Live TV Channels",Premier League Bournemouth vs Coventry City 10:00 AM ET Dec 19 Watch
-https://new.thetvapp.plus/tv-live/premier-league/bournemouth-coventry-city/9645680184
-#EXTINF:-1 group-title="Live TV Channels",Soccer
-https://new.thetvapp.plus/watch/soccer-streams
-#EXTINF:-1 group-title="Live TV Channels",soccer schedule
-https://thetvapp.plus/watch/soccer-streams
-#EXTINF:-1 group-title="Live TV Channels",WWE
-https://new.thetvapp.plus/watch/wwe-streams
-#EXTINF:-1 group-title="Live TV Channels",WWE
-https://thetvapp.plus/watch/wwe-streams
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sps8cG5n/321a48bccfc9.png" group-title="Live Events | Turkish Super Lig",Istanbul Basaksehir - Erzurum BB
+https://dlstreams.pk/stream/stream-3091.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sps8cG5n/321a48bccfc9.png" group-title="Live Events | Turkish Super Lig",Istanbul Basaksehir - Erzurum BB
+https://dlstreams.pk/stream/stream-4102.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/stream/stream-32.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/stream/stream-34.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/cast/stream-587.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/stream/stream-772.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/cast/stream-231.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/cast/stream-878.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/cast/stream-41.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/cast/stream-903.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/cast/stream-894.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/stream/stream-524.php
+#EXTINF:-1 group-title="Live Events | World Snooker",BetVictor Scottish Open, Semifinals
+https://dlstreams.pk/cast/stream-57.php
 #EXTINF:-1 group-title="Malaysia",Astro Cricket
 https://dlstreams.pk/stream/stream-370.php
 #EXTINF:-1 group-title="Malaysia",Astro Cricket
@@ -3173,6 +1527,8 @@ https://tvnow247.top/watch/eleven-sports-1-poland/
 https://tvnow247.top/watch/eleven-sports-2-poland/
 #EXTINF:-1 group-title="Poland",Eleven Sports 1 Poland
 https://tvnow247.top/watch/eleven-sports-3-poland/
+#EXTINF:-1 group-title="Poland",Eleven Sports 2 Poland
+https://dlstreams.pk/stream/stream-72.php
 #EXTINF:-1 group-title="Poland",Eleven Sports 3 Poland
 https://dlstreams.pk/stream/stream-428.php
 #EXTINF:-1 group-title="Poland",Eleven Sports 4 Poland
@@ -4158,8 +2514,6 @@ https://dlstreams.pk/stream/stream-451.php
 #EXTINF:-1 group-title="United Kingdom",Viaplay Sports 1 UK
 https://tvnow247.top/watch/viaplay-sports-1/
 #EXTINF:-1 group-title="United Kingdom",Viaplay Sports 2 UK
-https://dlstreams.pk/stream/stream-550.php
-#EXTINF:-1 group-title="United Kingdom",Viaplay Sports 2 UK
 https://tvnow247.top/watch/viaplay-sports-2/
 #EXTINF:-1 tvg-logo="https://i.ibb.co/21HY4J4d/cc592ff20d76.png" group-title="Upcoming Events | Belgian Pro League",Cercle Brugge KSV - Zulte-Waregem
 https://dlstreams.pk/cast/stream-69.php
@@ -4198,8 +2552,6 @@ https://dlstreams.pk/stream/stream-425.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fzDBxkjt/baa7dcec0518.png" group-title="Upcoming Events | Coupe de France",Saint-Pierre Milizac - Paris Saint-Germain
 https://dlstreams.pk/stream/stream-571.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/fzDBxkjt/baa7dcec0518.png" group-title="Upcoming Events | Coupe de France",Saint-Pierre Milizac - Paris Saint-Germain
-https://dlstreams.pk/stream/stream-4102.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/fzDBxkjt/baa7dcec0518.png" group-title="Upcoming Events | Coupe de France",Saint-Pierre Milizac - Paris Saint-Germain
 https://dlstreams.pk/cast/stream-491.php
 #EXTINF:-1 group-title="Upcoming Events | Coupe de France",Saint-Pryvé Saint Hilaire - Orléans
 https://dlstreams.pk/stream/stream-498.php
@@ -4237,12 +2589,16 @@ https://dlstreams.pk/cast/stream-167.php
 https://dlstreams.pk/stream/stream-3068.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2zHRnMC/a3b59181c3ce.png" group-title="Upcoming Events | English League Championship",Norwich City - Wolverhampton Wanderers
 https://dlstreams.pk/cast/stream-168.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2zHRnMC/a3b59181c3ce.png" group-title="Upcoming Events | English League Championship",Norwich City - Wolverhampton Wanderers
+https://dlstreams.pk/stream/stream-3008.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/cXkDChKd/1b83a4a6053a.png" group-title="Upcoming Events | English League Championship",Southampton - Blackburn Rovers
 https://dlstreams.pk/cast/stream-169.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/cXkDChKd/1b83a4a6053a.png" group-title="Upcoming Events | English League Championship",Southampton - Blackburn Rovers
 https://dlstreams.pk/cast/stream-943.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/cXkDChKd/1b83a4a6053a.png" group-title="Upcoming Events | English League Championship",Southampton - Blackburn Rovers
 https://dlstreams.pk/stream/stream-3007.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/cXkDChKd/1b83a4a6053a.png" group-title="Upcoming Events | English League Championship",Southampton - Blackburn Rovers
+https://dlstreams.pk/cast/stream-787.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/V01bvZHk/d10ac2a0c2d8.png" group-title="Upcoming Events | English League Championship",Wrexham - Queens Park Rangers
 https://dlstreams.pk/cast/stream-170.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/V01bvZHk/d10ac2a0c2d8.png" group-title="Upcoming Events | English League Championship",Wrexham - Queens Park Rangers
@@ -4277,6 +2633,12 @@ https://dlstreams.pk/stream/stream-4110.php
 https://dlstreams.pk/stream/stream-2008.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sd7YKTr7/d91e2e9a8ef1.png" group-title="Upcoming Events | English Premier League",AFC Bournemouth - Coventry City
 https://dlstreams.pk/stream/stream-458.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sd7YKTr7/d91e2e9a8ef1.png" group-title="Upcoming Events | English Premier League",AFC Bournemouth - Coventry City
+https://dlstreams.pk/cast/stream-81.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sd7YKTr7/d91e2e9a8ef1.png" group-title="Upcoming Events | English Premier League",AFC Bournemouth - Coventry City
+https://dlstreams.pk/stream/stream-4113.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sd7YKTr7/d91e2e9a8ef1.png" group-title="Upcoming Events | English Premier League",AFC Bournemouth - Coventry City
+https://dlstreams.pk/cast/stream-1.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sd7YKTr7/d91e2e9a8ef1.png" group-title="Upcoming Events | English Premier League",AFC Bournemouth - Coventry City
 https://dlstreams.pk/stream/stream-5018.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
@@ -4316,6 +2678,16 @@ https://streameast.cool/premier-league/fulham-leeds-united/54572480
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
 https://new.thetvapp.plus/tv-live/premier-league/fulham-leeds-united/9645685840
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
+https://dlstreams.pk/cast/stream-56.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
+https://dlstreams.pk/cast/stream-2.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
+https://dlstreams.pk/cast/stream-343.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
+https://dlstreams.pk/cast/stream-468.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
+https://dlstreams.pk/cast/stream-135.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tTTT05H7/74e5f2b5ab10.png" group-title="Upcoming Events | English Premier League",Leeds United - Fulham
 https://dlstreams.pk/stream/stream-5019.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Fvf3G5j/e2cbcfc3b27d.png" group-title="Upcoming Events | English Premier League",Liverpool - Tottenham Hotspur
 https://taifood-blog.asia/embed/pl/2026-12-19/liv-tot
@@ -4341,10 +2713,16 @@ https://dlstreams.pk/stream/stream-5024.php
 https://streameast.cool/premier-league/liverpool-fc-tottenham-hotspur/54572544
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Fvf3G5j/e2cbcfc3b27d.png" group-title="Upcoming Events | English Premier League",Liverpool - Tottenham Hotspur
 https://new.thetvapp.plus/tv-live/premier-league/liverpool-fc-tottenham-hotspur/9645697152
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Fvf3G5j/e2cbcfc3b27d.png" group-title="Upcoming Events | English Premier League",Liverpool - Tottenham Hotspur
+https://dlstreams.pk/cast/stream-13.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Fvf3G5j/e2cbcfc3b27d.png" group-title="Upcoming Events | English Premier League",Liverpool - Tottenham Hotspur
+https://dlstreams.pk/cast/stream-595.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
 https://dlstreams.pk/cast/stream-110.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
 https://taifood-blog.asia/embed/pl/2026-12-19/mci-hul
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/cast/stream-599.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
 https://dlstreams.pk/cast/stream-200.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
@@ -4359,6 +2737,24 @@ https://dlstreams.pk/stream/stream-2010.php
 https://streameast.cool/premier-league/hull-city-manchester-city/54572512
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
 https://new.thetvapp.plus/tv-live/premier-league/hull-city-manchester-city/9645691496
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/cast/stream-134.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/cast/stream-61.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/cast/stream-913.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/cast/stream-149.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/stream/stream-983.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/cast/stream-1063.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/stream/stream-1020.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/stream/stream-4101.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
+https://dlstreams.pk/stream/stream-461.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4QqRgvs/494314bd7510.png" group-title="Upcoming Events | English Premier League",Manchester City - Hull City
 https://dlstreams.pk/stream/stream-5020.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rG64gpKK/0b6cc9509736.png" group-title="Upcoming Events | French Top 14",Aviron Bayonnais - USA Perpignan
@@ -4524,7 +2920,7 @@ https://streameast.cool/serie-a/sassuolo-parma/54572640
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FbxwyJ2R/e12fe8e24079.png" group-title="Upcoming Events | Italian Serie A",Sassuolo - Parma
 https://new.thetvapp.plus/tv-live/serie-a/sassuolo-parma/9645714120
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FbxwyJ2R/e12fe8e24079.png" group-title="Upcoming Events | Italian Serie A",Sassuolo - Parma
-https://dlstreams.pk/stream/stream-72.php
+https://dlstreams.pk/cast/stream-72.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FbxwyJ2R/e12fe8e24079.png" group-title="Upcoming Events | Italian Serie A",Sassuolo - Parma
 https://dlstreams.pk/cast/stream-124.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FbxwyJ2R/e12fe8e24079.png" group-title="Upcoming Events | Italian Serie A",Sassuolo - Parma
@@ -4602,6 +2998,8 @@ https://dlstreams.pk/stream/stream-643.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
 https://dlstreams.pk/cast/stream-4.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
+https://dlstreams.pk/stream/stream-111.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
 https://dlstreams.pk/stream/stream-37.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
 https://dlstreams.pk/cast/stream-768.php
@@ -4618,11 +3016,11 @@ https://dlstreams.pk/stream/stream-113.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
 https://dlstreams.pk/stream/stream-98.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
-https://dlstreams.pk/cast/stream-111.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
 https://streameast.cool/nfl/seattle-seahawks-philadelphia-eagles/49259616
 #EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
 https://new.thetvapp.plus/tv-live/nfl/seattle-seahawks-philadelphia-eagles/8706637128
+#EXTINF:-1 tvg-logo="https://i.ibb.co/6RTDmTns/130472dc35f1.png" group-title="Upcoming Events | NFL",Philadelphia Eagles - Seattle Seahawks
+https://dlstreams.pk/stream/stream-1062.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YxD1d8S/a5b594ccb084.png" group-title="Upcoming Events | Portuguese Primeira Liga",Alverca - Gil Vicente
 https://dlstreams.pk/stream/stream-74.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YxD1d8S/a5b594ccb084.png" group-title="Upcoming Events | Portuguese Primeira Liga",Alverca - Gil Vicente
@@ -4668,57 +3066,15 @@ https://dlstreams.pk/cast/stream-76.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/C5SLzV5s/32a2e2562960.png" group-title="Upcoming Events | Spanish LALIGA",Osasuna - Villarreal
 https://dlstreams.pk/cast/stream-799.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/C5SLzV5s/32a2e2562960.png" group-title="Upcoming Events | Spanish LALIGA",Osasuna - Villarreal
-https://dlstreams.pk/cast/stream-550.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/C5SLzV5s/32a2e2562960.png" group-title="Upcoming Events | Spanish LALIGA",Osasuna - Villarreal
 https://dlstreams.pk/stream/stream-5023.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/C5SLzV5s/32a2e2562960.png" group-title="Upcoming Events | Spanish LALIGA",Osasuna - Villarreal
 https://streameast.cool/laliga/osasuna-villarreal/54572832
 #EXTINF:-1 tvg-logo="https://i.ibb.co/C5SLzV5s/32a2e2562960.png" group-title="Upcoming Events | Spanish LALIGA",Osasuna - Villarreal
 https://new.thetvapp.plus/tv-live/laliga/osasuna-villarreal/9645748056
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-139.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://taifood-blog.asia/embed/laliga/2026-12-19/sev-rac
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-14.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-398.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-401.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-92.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-55.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-538.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-1061.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-137.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-1024.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-475.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-619.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-375.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-3086.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-4106.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-584.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-456.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-15.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/cast/stream-712.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-5012.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y40S7S7K/ff45fb53adbc.png" group-title="Upcoming Events | Spanish LALIGA",Sevilla - Racing Santander
-https://dlstreams.pk/stream/stream-2002.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C5SLzV5s/32a2e2562960.png" group-title="Upcoming Events | Spanish LALIGA",Osasuna - Villarreal
+https://dlstreams.pk/cast/stream-492.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/C5SLzV5s/32a2e2562960.png" group-title="Upcoming Events | Spanish LALIGA",Osasuna - Villarreal
+https://dlstreams.pk/stream/stream-550.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sJ66mJx8/ca1897dcd55c.png" group-title="Upcoming Events | Spanish LALIGA",Valencia - Espanyol
 https://taifood-blog.asia/embed/laliga/2026-12-19/val-esp
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sJ66mJx8/ca1897dcd55c.png" group-title="Upcoming Events | Spanish LALIGA",Valencia - Espanyol
@@ -4757,30 +3113,6 @@ https://dlstreams.pk/stream/stream-289.php
 https://dlstreams.pk/cast/stream-138.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Zrj0ycZ/6b1a2275058a.png" group-title="Upcoming Events | Turkish Super Lig",Galatasaray - Alanyaspor
 https://dlstreams.pk/cast/stream-942.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/sps8cG5n/321a48bccfc9.png" group-title="Upcoming Events | Turkish Super Lig",Istanbul Basaksehir - Erzurum BB
-https://dlstreams.pk/stream/stream-3091.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/stream/stream-32.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/stream/stream-34.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/cast/stream-587.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/stream/stream-772.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/cast/stream-231.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/cast/stream-878.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/cast/stream-41.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/cast/stream-903.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/cast/stream-894.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/stream/stream-524.php
-#EXTINF:-1 group-title="Upcoming Events | World Snooker",BetVictor Scottish Open, Semifinals
-https://dlstreams.pk/cast/stream-57.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HD51JZDj/5fbe9c4e1b87.png" group-title="USA",A&E
 https://dlstreams.pk/stream/stream-302.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HD51JZDj/5fbe9c4e1b87.png" group-title="USA",A&E
