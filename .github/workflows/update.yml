@@ -34,14 +34,25 @@ jobs:
       - name: Run playlist aggregator
         env:
           PASTEFY_API_KEY: ${{ secrets.PASTEFY_API_KEY }}
+          PASTEFY_PASTE_ID: ${{ secrets.PASTEFY_PASTE_ID }}
         run: |
           python run_all.py
 
-      - name: Commit and push playlist
+      - name: Commit updated playlist.m3u
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+
           git add playlist.m3u
-          git diff --staged --quiet || git commit -m "Update consolidated playlist.m3u"
-          git pull --rebase --autostash origin main
+          if ! git diff --staged --quiet; then
+            git commit -m "Update consolidated playlist.m3u"
+          fi
+
+          git fetch origin main
+          if ! git rebase origin/main; then
+            git checkout --theirs -- playlist.m3u
+            git add playlist.m3u
+            git rebase --continue
+          fi
+
           git push origin HEAD:main
