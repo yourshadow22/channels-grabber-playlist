@@ -2,7 +2,8 @@ import os
 import re
 from pathlib import Path
 import requests
-from scrapers import pastefy_m3u, dlstreams, streameast, thetvapp
+from scrapers import pastefy_m3u
+#from scrapers import pastefy_m3u, dlstreams, streameast, thetvapp
 
 API_BASE = "https://pastefy.app/api/v2"
 
