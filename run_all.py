@@ -16,9 +16,9 @@ def normalize_match(title: str) -> str:
 def build_m3u(output_path: str = "playlist.m3u") -> int:
     sources = [
         ("Pastefy", pastefy_m3u.fetch),
-        ("DLStreams", dlstreams.fetch),
-        ("StreamEast", streameast.fetch),
-        ("TheTVApp", thetvapp.fetch),
+      #  ("DLStreams", dlstreams.fetch),
+      #  ("StreamEast", streameast.fetch),
+      #  ("TheTVApp", thetvapp.fetch),
     ]
     all_items = []
     for name, fn in sources:
