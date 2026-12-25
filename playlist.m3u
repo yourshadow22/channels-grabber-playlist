@@ -96,8 +96,6 @@ https://dlstreams.pk/stream/stream-81.php
 #EXTINF:-1 group-title="Brazil",ESPN Brasil
 https://tvnow247.top/watch/espn-brasil/
 #EXTINF:-1 group-title="Brazil",ESPN2 Brasil
-https://dlstreams.pk/stream/stream-82.php
-#EXTINF:-1 group-title="Brazil",ESPN2 Brasil
 https://tvnow247.top/watch/espn2-brasil/
 #EXTINF:-1 group-title="Brazil",ESPN3 Brasil
 https://dlstreams.pk/stream/stream-83.php
@@ -269,16 +267,12 @@ https://dlstreams.pk/stream/stream-407.php
 https://dlstreams.pk/stream/stream-410.php
 #EXTINF:-1 group-title="Canada",Sportsnet World
 https://tvnow247.top/watch/sportsnet-world/
-#EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 1
-https://dlstreams.pk/stream/stream-111.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 2
 https://dlstreams.pk/stream/stream-112.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 3
 https://dlstreams.pk/stream/stream-113.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 4
 https://dlstreams.pk/stream/stream-114.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 5
-https://dlstreams.pk/stream/stream-115.php
 #EXTINF:-1 group-title="Canada",TSN1
 https://tvnow247.top/watch/tsn/
 #EXTINF:-1 group-title="Canada",TSN2
@@ -333,6 +327,10 @@ https://tvnow247.top/watch/max-sport-croatia-1/
 https://dlstreams.pk/stream/stream-780.php
 #EXTINF:-1 group-title="Croatia",Max Sport 2 Croatia
 https://tvnow247.top/watch/max-sport-croatia-2/
+#EXTINF:-1 group-title="Croatia",Sport Klub 2 Croatia
+https://dlstreams.pk/stream/stream-102.php
+#EXTINF:-1 group-title="Croatia",Sport Klub 3 Croatia
+https://dlstreams.pk/stream/stream-103.php
 #EXTINF:-1 group-title="Croatia",Sport Klub 4 Croatia
 https://dlstreams.pk/stream/stream-104.php
 #EXTINF:-1 group-title="Croatia",Sport KLUB Golf Croatia
@@ -397,8 +395,6 @@ https://dlstreams.pk/stream/stream-1035.php
 https://dlstreams.pk/stream/stream-1036.php
 #EXTINF:-1 group-title="Czech Republic",Nova HD CZ
 https://dlstreams.pk/stream/stream-1034.php
-#EXTINF:-1 group-title="Czech Republic",Nova Sport 1 CZ
-https://dlstreams.pk/stream/stream-1021.php
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 1 CZ
 https://tvnow247.top/watch/nova-sport/
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 2 CZ
@@ -533,8 +529,6 @@ https://tvnow247.top/watch/arte-france/
 https://dlstreams.pk/stream/stream-961.php
 #EXTINF:-1 group-title="France",Automoto La chaîne
 https://tvnow247.top/watch/automoto-la-chaine/
-#EXTINF:-1 group-title="France",beIN SPORTS 1 France
-https://dlstreams.pk/stream/stream-116.php
 #EXTINF:-1 group-title="France",beIN SPORTS 1 France
 https://tvnow247.top/watch/bein-sports-1-france/
 #EXTINF:-1 group-title="France",beIN SPORTS 2 France
@@ -828,11 +822,7 @@ https://dlstreams.pk/stream/stream-624.php
 #EXTINF:-1 group-title="Greece",Cosmote Sport 3 HD
 https://tvnow247.top/watch/cosmote-sport-3-hd/
 #EXTINF:-1 group-title="Greece",Cosmote Sport 4 HD
-https://dlstreams.pk/stream/stream-625.php
-#EXTINF:-1 group-title="Greece",Cosmote Sport 4 HD
 https://tvnow247.top/watch/cosmote-sport-4-hd/
-#EXTINF:-1 group-title="Greece",Cosmote Sport 5 HD
-https://dlstreams.pk/stream/stream-626.php
 #EXTINF:-1 group-title="Greece",Cosmote Sport 5 HD
 https://tvnow247.top/watch/cosmote-sport-5-hd/
 #EXTINF:-1 group-title="Greece",Cosmote Sport 6 HD
@@ -995,8 +985,6 @@ https://tvnow247.top/watch/sport-4-israel/
 https://dlstreams.pk/stream/stream-148.php
 #EXTINF:-1 group-title="Israel",Sport 5 Gold Israel
 https://tvnow247.top/watch/sport-5-gold-israel/
-#EXTINF:-1 group-title="Israel",Sport 5 Israel
-https://dlstreams.pk/stream/stream-144.php
 #EXTINF:-1 group-title="Israel",Sport 5 Israel
 https://tvnow247.top/watch/sport-5-israel/
 #EXTINF:-1 group-title="Israel",Sport 5 Live Israel
@@ -1167,8 +1155,6 @@ https://tvnow247.top/watch/sky-sport-motogp-italy/
 https://dlstreams.pk/stream/stream-576.php
 #EXTINF:-1 group-title="Italy",Sky Sport Tennis Italy
 https://tvnow247.top/watch/sky-sport-tennis-italy/
-#EXTINF:-1 group-title="Italy",Sky Sport UNO Italy
-https://dlstreams.pk/stream/stream-461.php
 #EXTINF:-1 group-title="Italy",Sky Sport UNO Italy
 https://tvnow247.top/watch/sky-sport-uno-italy/
 #EXTINF:-1 group-title="Italy",Sky Sports Golf Italy
@@ -1616,8 +1602,6 @@ https://dlstreams.pk/stream/stream-722.php
 #EXTINF:-1 group-title="Portugal",SIC Portugal
 https://tvnow247.top/watch/sic-portugal/
 #EXTINF:-1 group-title="Portugal",Sport TV1 Portugal
-https://dlstreams.pk/stream/stream-49.php
-#EXTINF:-1 group-title="Portugal",Sport TV1 Portugal
 https://tvnow247.top/watch/sport-tv-portugal-1/
 #EXTINF:-1 group-title="Portugal",Sport TV2 Portugal
 https://dlstreams.pk/stream/stream-74.php
@@ -1697,8 +1681,6 @@ https://tvnow247.top/watch/bein-sports-6-arabic/
 https://dlstreams.pk/stream/stream-97.php
 #EXTINF:-1 group-title="Qatar",beIN Sports 7 Arabic
 https://tvnow247.top/watch/bein-sports-7-arabic/
-#EXTINF:-1 group-title="Qatar",beIN Sports 8 Arabic
-https://dlstreams.pk/stream/stream-98.php
 #EXTINF:-1 group-title="Qatar",beIN Sports 8 Arabic
 https://tvnow247.top/watch/bein-sports-8-arabic/
 #EXTINF:-1 group-title="Qatar",beIN Sports 9 Arabic
@@ -1787,6 +1769,8 @@ https://dlstreams.pk/stream/stream-138.php
 https://dlstreams.pk/stream/stream-573.php
 #EXTINF:-1 group-title="Russia",Match Premier Russia
 https://tvnow247.top/watch/match-premier/
+#EXTINF:-1 group-title="Russia",Match TV Russia
+https://dlstreams.pk/stream/stream-127.php
 #EXTINF:-1 group-title="Russia",Match TV Russia
 https://tvnow247.top/watch/match-tv/
 #EXTINF:-1 group-title="Russia",МАТЧ! БОЕЦ Russia
@@ -2202,6 +2186,8 @@ https://dlstreams.pk/stream/stream-701.php
 #EXTINF:-1 group-title="Sweden",TV4 Tennis
 https://tvnow247.top/watch/tv4-tennis/
 #EXTINF:-1 group-title="Turkiye",A Spor Turkey
+https://dlstreams.pk/stream/stream-1011.php
+#EXTINF:-1 group-title="Turkiye",A Spor Turkey
 https://tvnow247.top/watch/a-spor-turkey/
 #EXTINF:-1 group-title="Turkiye",ATV Turkey
 https://dlstreams.pk/stream/stream-1000.php
@@ -2482,8 +2468,6 @@ https://dlstreams.pk/stream/stream-38.php
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Main Event
 https://tvnow247.top/watch/sky-sports-main-event/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports MIX UK
-https://dlstreams.pk/stream/stream-449.php
-#EXTINF:-1 group-title="United Kingdom",Sky Sports MIX UK
 https://tvnow247.top/watch/sky-sports-mix-uk/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports News UK
 https://dlstreams.pk/stream/stream-366.php
@@ -2501,8 +2485,6 @@ https://tvnow247.top/watch/sky-sports-racing-uk/
 https://dlstreams.pk/stream/stream-46.php
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Tennis UK
 https://tvnow247.top/watch/sky-sports-tennis-2/
-#EXTINF:-1 group-title="United Kingdom",Sky Sports+ Plus
-https://dlstreams.pk/stream/stream-36.php
 #EXTINF:-1 group-title="United Kingdom",Sky Sports+ Plus
 https://tvnow247.top/watch/sky-sports-plus/
 #EXTINF:-1 group-title="United Kingdom",Sky Witness HD
@@ -2533,36 +2515,124 @@ https://tvnow247.top/watch/viaplay-sports-1/
 https://dlstreams.pk/stream/stream-550.php
 #EXTINF:-1 group-title="United Kingdom",Viaplay Sports 2 UK
 https://tvnow247.top/watch/viaplay-sports-2/
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zpys4C5C/2b26328febdc.jpg" group-title="Upcoming Events | Boxing",Jake Paul vs Cédric Doumbé
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://streamer.st/embed/nba/2026-12-25/mia-bos
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://dlstreams.pk/cast/stream-231.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://dlstreams.pk/cast/stream-521.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://dlstreams.pk/stream/stream-626.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://dlstreams.pk/cast/stream-896.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://streameast.cool/nba/miami-heat-boston-celtics/54807840
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
 https://dlstreams.pk/cast/stream-6.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zpys4C5C/2b26328febdc.jpg" group-title="Upcoming Events | Boxing",Jake Paul vs Cédric Doumbé
-https://streamer.st/embed/jake-paul-vs-doumbe-34180
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zpys4C5C/2b26328febdc.jpg" group-title="Upcoming Events | Boxing",Jake Paul vs Cédric Doumbé
-https://dlstreams.pk/cast/stream-55.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zpys4C5C/2b26328febdc.jpg" group-title="Upcoming Events | Boxing",Jake Paul vs Cédric Doumbé
-https://new.thetvapp.plus/live/boxing/jake-paul-vs-cedric-doumbe-live-streaming
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Zpys4C5C/2b26328febdc.jpg" group-title="Upcoming Events | Boxing",Jake Paul vs Cédric Doumbé
-https://streameast.cool/stream/boxing/jake-paul-vs-cedric-doumbe-live-stream
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5WY9DykW/0d0ce44dd0a1.png" group-title="Upcoming Events | Russian KHL",Lokomotiv Yaroslavl - CSKA Moscow
-https://dlstreams.pk/stream/stream-127.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/v4dF2bKX/645eb91a1321.png" group-title="Upcoming Events | Turkish Cup",Ankara Keçiörengücü - Kocaelispor
-https://dlstreams.pk/stream/stream-103.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZKGScB5/b23ba4bfad0d.png" group-title="Upcoming Events | Turkish Cup",Beşiktaş - Eskişehirspor
-https://dlstreams.pk/cast/stream-135.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/k2SVVm2g/b5ff08f57e74.png" group-title="Upcoming Events | Turkish Cup",Gaziantep - Balıkesirspor
-https://dlstreams.pk/stream/stream-1011.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/k2SVVm2g/b5ff08f57e74.png" group-title="Upcoming Events | Turkish Cup",Gaziantep - Balıkesirspor
-https://dlstreams.pk/cast/stream-1000.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/k2SVVm2g/b5ff08f57e74.png" group-title="Upcoming Events | Turkish Cup",Gaziantep - Balıkesirspor
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://dlstreams.pk/cast/stream-11.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
+https://new.thetvapp.plus/tv-live/nba/miami-heat-boston-celtics/9687285720
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
+https://streamer.st/embed/nba/2026-12-25/phi-lal
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
+https://dlstreams.pk/cast/stream-4.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
+https://streameast.cool/nba/los-angeles-lakers-philadelphia-76ers/54807872
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
+https://dlstreams.pk/cast/stream-9.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
+https://new.thetvapp.plus/tv-live/nba/los-angeles-lakers-philadelphia-76ers/9687291376
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://streamer.st/embed/nba/2026-12-25/sa-ny
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-116.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-115.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-114.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
 https://dlstreams.pk/stream/stream-101.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y77qdmcx/e7caacb30818.png" group-title="Upcoming Events | Turkish Cup",Göztepe - Çorum
-https://dlstreams.pk/cast/stream-474.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dwswDGGB/445ff4496140.png" group-title="Upcoming Events | Turkish Cup",Trabzonspor - Sebatspor
-https://dlstreams.pk/cast/stream-139.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dwswDGGB/445ff4496140.png" group-title="Upcoming Events | Turkish Cup",Trabzonspor - Sebatspor
-https://dlstreams.pk/stream/stream-102.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dwswDGGB/445ff4496140.png" group-title="Upcoming Events | Turkish Cup",Trabzonspor - Sebatspor
-https://dlstreams.pk/cast/stream-571.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-134.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-51.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-766.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-449.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-61.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-45.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-44.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-38.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-36.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-144.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-5.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-7.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-437.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-875.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-128.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-150.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-800.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-49.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-1021.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-375.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-466.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-625.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-82.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-98.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/stream/stream-461.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://streameast.cool/nba/san-antonio-spurs-new-york-knicks/54807808
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://new.thetvapp.plus/tv-live/nba/san-antonio-spurs-new-york-knicks/9687280064
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-379.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+https://dlstreams.pk/cast/stream-10.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+https://streamer.st/embed/nfl/2026-12-25/gb-chi
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+https://dlstreams.pk/cast/stream-839.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+https://dlstreams.pk/stream/stream-111.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+https://dlstreams.pk/cast/stream-113.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+https://dlstreams.pk/cast/stream-3.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+https://streameast.cool/nfl/green-bay-packers-chicago-bears/49260128
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+https://new.thetvapp.plus/tv-live/nfl/green-bay-packers-chicago-bears/8706727624
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
+https://streamer.st/embed/nfl/2026-12-25/buf-den
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
+https://dlstreams.pk/cast/stream-1.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
+https://streameast.cool/nfl/denver-broncos-buffalo-bills/49260160
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
+https://new.thetvapp.plus/tv-live/nfl/denver-broncos-buffalo-bills/8706733280
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HD51JZDj/5fbe9c4e1b87.png" group-title="USA",A&E
 https://dlstreams.pk/stream/stream-302.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HD51JZDj/5fbe9c4e1b87.png" group-title="USA",A&E
@@ -2788,11 +2858,7 @@ https://dlstreams.pk/stream/stream-315.php
 #EXTINF:-1 group-title="USA",E! Entertainment Television
 https://tvnow247.top/watch/e-entertainment-television/
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN
-https://dlstreams.pk/stream/stream-44.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN
 https://tvnow247.top/watch/espn-usa/
-#EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN 2
-https://dlstreams.pk/stream/stream-45.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN 2
 https://tvnow247.top/watch/espn2-usa/
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN Deportes
