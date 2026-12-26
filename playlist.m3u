@@ -102,8 +102,6 @@ https://dlstreams.pk/stream/stream-83.php
 #EXTINF:-1 group-title="Brazil",ESPN3 Brasil
 https://tvnow247.top/watch/espn3-brasil/
 #EXTINF:-1 group-title="Brazil",ESPN4 Brasil
-https://dlstreams.pk/stream/stream-85.php
-#EXTINF:-1 group-title="Brazil",ESPN4 Brasil
 https://tvnow247.top/watch/espn4-brasil/
 #EXTINF:-1 group-title="Brazil",Globo RIO
 https://dlstreams.pk/stream/stream-761.php
@@ -117,8 +115,6 @@ https://tvnow247.top/watch/globo-sp/
 https://dlstreams.pk/stream/stream-88.php
 #EXTINF:-1 group-title="Brazil",Premier Brasil
 https://tvnow247.top/watch/premier-brasil/
-#EXTINF:-1 group-title="Brazil",SporTV Brasil
-https://dlstreams.pk/stream/stream-78.php
 #EXTINF:-1 group-title="Brazil",SporTV Brasil
 https://tvnow247.top/watch/sportv-brasil-1/
 #EXTINF:-1 group-title="Brazil",SporTV2 Brasil
@@ -267,6 +263,8 @@ https://dlstreams.pk/stream/stream-407.php
 https://dlstreams.pk/stream/stream-410.php
 #EXTINF:-1 group-title="Canada",Sportsnet World
 https://tvnow247.top/watch/sportsnet-world/
+#EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 1
+https://dlstreams.pk/stream/stream-111.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 2
 https://dlstreams.pk/stream/stream-112.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/b5kv15QP/64d0dc85bd49.png" group-title="Canada",TSN 3
@@ -304,8 +302,6 @@ https://dlstreams.pk/stream/stream-286.php
 #EXTINF:-1 group-title="Canada",YTV CA
 https://tvnow247.top/watch/ytv-ca/
 #EXTINF:-1 group-title="Croatia",Arena Sport 1 Croatia
-https://dlstreams.pk/stream/stream-432.php
-#EXTINF:-1 group-title="Croatia",Arena Sport 1 Croatia
 https://tvnow247.top/watch/arena-sport-1-croatia/
 #EXTINF:-1 group-title="Croatia",Arena Sport 1 Croatia
 https://tvnow247.top/watch/arena-sport-2-croatia/
@@ -313,12 +309,6 @@ https://tvnow247.top/watch/arena-sport-2-croatia/
 https://tvnow247.top/watch/arena-sport-3-croatia/
 #EXTINF:-1 group-title="Croatia",Arena Sport 1 Croatia
 https://tvnow247.top/watch/arena-sport-4-croatia/
-#EXTINF:-1 group-title="Croatia",Arena Sport 2 Croatia
-https://dlstreams.pk/stream/stream-433.php
-#EXTINF:-1 group-title="Croatia",Arena Sport 3 Croatia
-https://dlstreams.pk/stream/stream-434.php
-#EXTINF:-1 group-title="Croatia",Arena Sport 4 Croatia
-https://dlstreams.pk/stream/stream-580.php
 #EXTINF:-1 group-title="Croatia",Max Sport 1 Croatia
 https://dlstreams.pk/stream/stream-779.php
 #EXTINF:-1 group-title="Croatia",Max Sport 1 Croatia
@@ -327,6 +317,8 @@ https://tvnow247.top/watch/max-sport-croatia-1/
 https://dlstreams.pk/stream/stream-780.php
 #EXTINF:-1 group-title="Croatia",Max Sport 2 Croatia
 https://tvnow247.top/watch/max-sport-croatia-2/
+#EXTINF:-1 group-title="Croatia",Sport Klub 1 Croatia
+https://dlstreams.pk/stream/stream-101.php
 #EXTINF:-1 group-title="Croatia",Sport Klub 2 Croatia
 https://dlstreams.pk/stream/stream-102.php
 #EXTINF:-1 group-title="Croatia",Sport Klub 3 Croatia
@@ -382,8 +374,6 @@ https://dlstreams.pk/stream/stream-1048.php
 #EXTINF:-1 group-title="Czech Republic",Canal+ Sport 8 CZ
 https://dlstreams.pk/stream/stream-1049.php
 #EXTINF:-1 group-title="Czech Republic",Canal+ Sport CZ
-https://dlstreams.pk/stream/stream-1020.php
-#EXTINF:-1 group-title="Czech Republic",Canal+ Sport CZ
 https://tvnow247.top/watch/canal-plus-sport-cz/
 #EXTINF:-1 group-title="Czech Republic",CT Sport CZ
 https://dlstreams.pk/stream/stream-1033.php
@@ -396,25 +386,19 @@ https://dlstreams.pk/stream/stream-1036.php
 #EXTINF:-1 group-title="Czech Republic",Nova HD CZ
 https://dlstreams.pk/stream/stream-1034.php
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 1 CZ
+https://dlstreams.pk/stream/stream-1021.php
+#EXTINF:-1 group-title="Czech Republic",Nova Sport 1 CZ
 https://tvnow247.top/watch/nova-sport/
-#EXTINF:-1 group-title="Czech Republic",Nova Sport 2 CZ
-https://dlstreams.pk/stream/stream-1022.php
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 2 CZ
 https://tvnow247.top/watch/nova-sport-cz-2/
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 3 CZ
-https://dlstreams.pk/stream/stream-1023.php
-#EXTINF:-1 group-title="Czech Republic",Nova Sport 3 CZ
 https://tvnow247.top/watch/nova-sport-cz-3/
-#EXTINF:-1 group-title="Czech Republic",Nova Sport 4 CZ
-https://dlstreams.pk/stream/stream-1024.php
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 4 CZ
 https://tvnow247.top/watch/nova-sport-cz-4/
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 5 CZ
 https://dlstreams.pk/stream/stream-1025.php
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 5 CZ
 https://tvnow247.top/watch/nova-sport-cz-5/
-#EXTINF:-1 group-title="Czech Republic",Nova Sport 6 CZ
-https://dlstreams.pk/stream/stream-1026.php
 #EXTINF:-1 group-title="Czech Republic",Nova Sport 6 CZ
 https://tvnow247.top/watch/nova-sport-cz-6/
 #EXTINF:-1 group-title="Czech Republic",OnePlay MD2 CZ
@@ -544,8 +528,6 @@ https://dlstreams.pk/stream/stream-500.php
 #EXTINF:-1 group-title="France",beIN Sports MAX 10 France
 https://tvnow247.top/watch/bein-sports-max-10-france/
 #EXTINF:-1 group-title="France",beIN Sports MAX 4 France
-https://dlstreams.pk/stream/stream-494.php
-#EXTINF:-1 group-title="France",beIN Sports MAX 4 France
 https://tvnow247.top/watch/bein-sports-max-4-france/
 #EXTINF:-1 group-title="France",beIN Sports MAX 4 France
 https://tvnow247.top/watch/bein-sports-max-5-france/
@@ -576,15 +558,11 @@ https://dlstreams.pk/stream/stream-956.php
 #EXTINF:-1 group-title="France",C8 France
 https://tvnow247.top/watch/c8-france/
 #EXTINF:-1 group-title="France",Canal+ Foot France
-https://dlstreams.pk/stream/stream-463.php
-#EXTINF:-1 group-title="France",Canal+ Foot France
 https://tvnow247.top/watch/canal-plus-foot-france/
 #EXTINF:-1 group-title="France",Canal+ Formula 1
 https://dlstreams.pk/stream/stream-273.php
 #EXTINF:-1 group-title="France",Canal+ Formula 1
 https://tvnow247.top/watch/canal-plus-formula-1/
-#EXTINF:-1 group-title="France",Canal+ France
-https://dlstreams.pk/stream/stream-121.php
 #EXTINF:-1 group-title="France",Canal+ France
 https://tvnow247.top/watch/canal-plus-france/
 #EXTINF:-1 group-title="France",Canal+ MotoGP France
@@ -607,8 +585,6 @@ https://tvnow247.top/watch/canal-plus-sport-5-afrique/
 https://dlstreams.pk/stream/stream-122.php
 #EXTINF:-1 group-title="France",Canal+ Sport France
 https://tvnow247.top/watch/canal-plus-sport-france/
-#EXTINF:-1 group-title="France",Canal+ Sport360
-https://dlstreams.pk/stream/stream-464.php
 #EXTINF:-1 group-title="France",Canal+ Sport360
 https://tvnow247.top/watch/canal-plus-sport360/
 #EXTINF:-1 group-title="France",CNews France
@@ -746,8 +722,6 @@ https://dlstreams.pk/stream/stream-948.php
 #EXTINF:-1 group-title="Germany",Sky Sport Bundesliga 5
 https://dlstreams.pk/stream/stream-949.php
 #EXTINF:-1 group-title="Germany",Sky Sport Mix DE
-https://dlstreams.pk/stream/stream-557.php
-#EXTINF:-1 group-title="Germany",Sky Sport Mix DE
 https://tvnow247.top/watch/sky-sport-mix-de/
 #EXTINF:-1 group-title="Germany",Sky Sport Top Event DE
 https://dlstreams.pk/stream/stream-556.php
@@ -810,8 +784,6 @@ https://dlstreams.pk/stream/stream-728.php
 #EXTINF:-1 group-title="Germany",ZDF Info DE
 https://tvnow247.top/watch/zdf-info/
 #EXTINF:-1 group-title="Greece",Cosmote Sport 1 HD
-https://dlstreams.pk/stream/stream-622.php
-#EXTINF:-1 group-title="Greece",Cosmote Sport 1 HD
 https://tvnow247.top/watch/cosmote-sport-1-hd/
 #EXTINF:-1 group-title="Greece",Cosmote Sport 2 HD
 https://dlstreams.pk/stream/stream-623.php
@@ -858,8 +830,6 @@ https://dlstreams.pk/stream/stream-631.php
 #EXTINF:-1 group-title="Greece",Nova Sports 1 Greece
 https://tvnow247.top/watch/nova-sports-greece-1/
 #EXTINF:-1 group-title="Greece",Nova Sports 2 Greece
-https://dlstreams.pk/stream/stream-632.php
-#EXTINF:-1 group-title="Greece",Nova Sports 2 Greece
 https://tvnow247.top/watch/nova-sports-greece-2/
 #EXTINF:-1 group-title="Greece",Nova Sports 3 Greece
 https://dlstreams.pk/stream/stream-633.php
@@ -886,11 +856,7 @@ https://dlstreams.pk/stream/stream-599.php
 #EXTINF:-1 group-title="Greece",Nova Sports Premier League Greece
 https://tvnow247.top/watch/nova-sports-premier-league-greece/
 #EXTINF:-1 group-title="Greece",Nova Sports Prime Greece
-https://dlstreams.pk/stream/stream-638.php
-#EXTINF:-1 group-title="Greece",Nova Sports Prime Greece
 https://tvnow247.top/watch/nova-sports-prime-greece/
-#EXTINF:-1 group-title="Greece",Nova Sports Start Greece
-https://dlstreams.pk/stream/stream-637.php
 #EXTINF:-1 group-title="Greece",Nova Sports Start Greece
 https://tvnow247.top/watch/nova-sports-start-greece/
 #EXTINF:-1 group-title="India",SONY TEN 1
@@ -966,33 +932,23 @@ https://dlstreams.pk/stream/stream-542.php
 #EXTINF:-1 group-title="Israel",ONE 2 HD Israel
 https://tvnow247.top/watch/one-hd-israel-2/
 #EXTINF:-1 group-title="Israel",Sport 1 Israel
-https://dlstreams.pk/stream/stream-140.php
-#EXTINF:-1 group-title="Israel",Sport 1 Israel
 https://tvnow247.top/watch/sport-1-israel/
-#EXTINF:-1 group-title="Israel",Sport 2 Israel
-https://dlstreams.pk/stream/stream-141.php
 #EXTINF:-1 group-title="Israel",Sport 2 Israel
 https://tvnow247.top/watch/sport-2-israel/
 #EXTINF:-1 group-title="Israel",Sport 3 Israel
-https://dlstreams.pk/stream/stream-142.php
-#EXTINF:-1 group-title="Israel",Sport 3 Israel
 https://tvnow247.top/watch/sport-3-israel/
-#EXTINF:-1 group-title="Israel",Sport 4 Israel
-https://dlstreams.pk/stream/stream-143.php
 #EXTINF:-1 group-title="Israel",Sport 4 Israel
 https://tvnow247.top/watch/sport-4-israel/
 #EXTINF:-1 group-title="Israel",Sport 5 Gold Israel
-https://dlstreams.pk/stream/stream-148.php
-#EXTINF:-1 group-title="Israel",Sport 5 Gold Israel
 https://tvnow247.top/watch/sport-5-gold-israel/
+#EXTINF:-1 group-title="Israel",Sport 5 Israel
+https://dlstreams.pk/stream/stream-144.php
 #EXTINF:-1 group-title="Israel",Sport 5 Israel
 https://tvnow247.top/watch/sport-5-israel/
 #EXTINF:-1 group-title="Israel",Sport 5 Live Israel
 https://dlstreams.pk/stream/stream-146.php
 #EXTINF:-1 group-title="Israel",Sport 5 Live Israel
 https://tvnow247.top/watch/sport-5-live-israel/
-#EXTINF:-1 group-title="Israel",Sport 5 PLUS Israel
-https://dlstreams.pk/stream/stream-145.php
 #EXTINF:-1 group-title="Israel",Sport 5 PLUS Israel
 https://tvnow247.top/watch/sport-5-plus-israel/
 #EXTINF:-1 group-title="Israel",Sport 5 Star Israel
@@ -1136,8 +1092,6 @@ https://dlstreams.pk/stream/stream-875.php
 #EXTINF:-1 group-title="Italy",Sky Sport Basket Italy
 https://tvnow247.top/watch/sky-sport-basket/
 #EXTINF:-1 group-title="Italy",Sky Sport Calcio Italy
-https://dlstreams.pk/stream/stream-870.php
-#EXTINF:-1 group-title="Italy",Sky Sport Calcio Italy
 https://tvnow247.top/watch/sky-sport-calcio/
 #EXTINF:-1 group-title="Italy",Sky Sport F1 Italy
 https://dlstreams.pk/stream/stream-577.php
@@ -1155,6 +1109,8 @@ https://tvnow247.top/watch/sky-sport-motogp-italy/
 https://dlstreams.pk/stream/stream-576.php
 #EXTINF:-1 group-title="Italy",Sky Sport Tennis Italy
 https://tvnow247.top/watch/sky-sport-tennis-italy/
+#EXTINF:-1 group-title="Italy",Sky Sport UNO Italy
+https://dlstreams.pk/stream/stream-461.php
 #EXTINF:-1 group-title="Italy",Sky Sport UNO Italy
 https://tvnow247.top/watch/sky-sport-uno-italy/
 #EXTINF:-1 group-title="Italy",Sky Sports Golf Italy
@@ -1364,8 +1320,6 @@ https://tvnow247.top/watch/m4-sports/
 #EXTINF:-1 group-title="Other",OnTime Sports
 https://tvnow247.top/watch/ontime-sports/
 #EXTINF:-1 group-title="Other",Sky Sport Austria 1 HD
-https://dlstreams.pk/stream/stream-559.php
-#EXTINF:-1 group-title="Other",Sky Sport Austria 1 HD
 https://tvnow247.top/watch/sky-sport-austria/
 #EXTINF:-1 group-title="Other",SuperSport MaXimo 1
 https://tvnow247.top/watch/supersport-maximo/
@@ -1399,18 +1353,10 @@ https://tvnow247.top/watch/ptv-sports/
 https://dlstreams.pk/stream/stream-741.php
 #EXTINF:-1 group-title="Pakistan",Ten Sports PK
 https://tvnow247.top/watch/ten-sports-pk/
-#EXTINF:-1 group-title="Poland",Canal+ Extra 1 Poland
-https://dlstreams.pk/stream/stream-983.php
 #EXTINF:-1 group-title="Poland",Canal+ Extra 2 Poland
 https://dlstreams.pk/stream/stream-984.php
-#EXTINF:-1 group-title="Poland",Canal+ Extra 3 Poland
-https://dlstreams.pk/stream/stream-985.php
 #EXTINF:-1 group-title="Poland",Canal+ Extra 4 Poland
 https://dlstreams.pk/stream/stream-986.php
-#EXTINF:-1 group-title="Poland",Canal+ Extra 5 Poland
-https://dlstreams.pk/stream/stream-987.php
-#EXTINF:-1 group-title="Poland",Canal+ Extra 6 Poland
-https://dlstreams.pk/stream/stream-988.php
 #EXTINF:-1 group-title="Poland",Canal+ Extra 7 Poland
 https://dlstreams.pk/stream/stream-989.php
 #EXTINF:-1 group-title="Poland",Canal+ Family Poland
@@ -1562,8 +1508,6 @@ https://dlstreams.pk/stream/stream-918.php
 #EXTINF:-1 group-title="Portugal",DAZN Portugal FIFA Mundial de Clubes
 https://tvnow247.top/watch/dazn-portugal-fifa-mundial-de-clubes/
 #EXTINF:-1 group-title="Portugal",Eleven Sports 1 Portugal
-https://dlstreams.pk/stream/stream-455.php
-#EXTINF:-1 group-title="Portugal",Eleven Sports 1 Portugal
 https://tvnow247.top/watch/eleven-sports-1-portugal/
 #EXTINF:-1 group-title="Portugal",Eleven Sports 1 Portugal
 https://tvnow247.top/watch/eleven-sports-2-portugal/
@@ -1573,12 +1517,6 @@ https://tvnow247.top/watch/eleven-sports-3-portugal/
 https://tvnow247.top/watch/eleven-sports-4-portugal/
 #EXTINF:-1 group-title="Portugal",Eleven Sports 1 Portugal
 https://tvnow247.top/watch/eleven-sports-5-portugal/
-#EXTINF:-1 group-title="Portugal",Eleven Sports 2 Portugal
-https://dlstreams.pk/stream/stream-456.php
-#EXTINF:-1 group-title="Portugal",Eleven Sports 3 Portugal
-https://dlstreams.pk/stream/stream-457.php
-#EXTINF:-1 group-title="Portugal",Eleven Sports 4 Portugal
-https://dlstreams.pk/stream/stream-458.php
 #EXTINF:-1 group-title="Portugal",Eleven Sports 5 Portugal
 https://dlstreams.pk/stream/stream-459.php
 #EXTINF:-1 group-title="Portugal",Porto Canal Portugal
@@ -1654,23 +1592,13 @@ https://dlstreams.pk/stream/stream-782.php
 #EXTINF:-1 group-title="Qatar",Alkass Two
 https://tvnow247.top/watch/alkass-two/
 #EXTINF:-1 group-title="Qatar",beIN Sports 1 Arabic
-https://dlstreams.pk/stream/stream-91.php
-#EXTINF:-1 group-title="Qatar",beIN Sports 1 Arabic
 https://tvnow247.top/watch/bein-sports-1-arabic/
-#EXTINF:-1 group-title="Qatar",beIN Sports 2 Arabic
-https://dlstreams.pk/stream/stream-92.php
 #EXTINF:-1 group-title="Qatar",beIN Sports 2 Arabic
 https://tvnow247.top/watch/bein-sports-2-arabic/
 #EXTINF:-1 group-title="Qatar",beIN Sports 3 Arabic
-https://dlstreams.pk/stream/stream-93.php
-#EXTINF:-1 group-title="Qatar",beIN Sports 3 Arabic
 https://tvnow247.top/watch/bein-sports-3-arabic/
 #EXTINF:-1 group-title="Qatar",beIN Sports 4 Arabic
-https://dlstreams.pk/stream/stream-94.php
-#EXTINF:-1 group-title="Qatar",beIN Sports 4 Arabic
 https://tvnow247.top/watch/bein-sports-4-arabic/
-#EXTINF:-1 group-title="Qatar",beIN Sports 5 Arabic
-https://dlstreams.pk/stream/stream-95.php
 #EXTINF:-1 group-title="Qatar",beIN Sports 5 Arabic
 https://tvnow247.top/watch/bein-sports-5-arabic/
 #EXTINF:-1 group-title="Qatar",beIN Sports 6 Arabic
@@ -1769,8 +1697,6 @@ https://dlstreams.pk/stream/stream-138.php
 https://dlstreams.pk/stream/stream-573.php
 #EXTINF:-1 group-title="Russia",Match Premier Russia
 https://tvnow247.top/watch/match-premier/
-#EXTINF:-1 group-title="Russia",Match TV Russia
-https://dlstreams.pk/stream/stream-127.php
 #EXTINF:-1 group-title="Russia",Match TV Russia
 https://tvnow247.top/watch/match-tv/
 #EXTINF:-1 group-title="Russia",МАТЧ! БОЕЦ Russia
@@ -1903,10 +1829,6 @@ https://dlstreams.pk/stream/stream-1051.php
 https://dlstreams.pk/stream/stream-1050.php
 #EXTINF:-1 group-title="Slovakia",JOJ Šport SK
 https://dlstreams.pk/stream/stream-1052.php
-#EXTINF:-1 group-title="Slovakia",Nova Sport 3 SK
-https://dlstreams.pk/stream/stream-1060.php
-#EXTINF:-1 group-title="Slovakia",Nova Sport 4 SK
-https://dlstreams.pk/stream/stream-1061.php
 #EXTINF:-1 group-title="Slovakia",Nova Sport 5 SK
 https://dlstreams.pk/stream/stream-1062.php
 #EXTINF:-1 group-title="Slovakia",Voyo Special 1 SK
@@ -2014,8 +1936,6 @@ https://dlstreams.pk/stream/stream-535.php
 #EXTINF:-1 group-title="Spain",Cuatro Spain
 https://tvnow247.top/watch/cuatro-spain/
 #EXTINF:-1 group-title="Spain",DAZN 1 Spain
-https://dlstreams.pk/stream/stream-445.php
-#EXTINF:-1 group-title="Spain",DAZN 1 Spain
 https://tvnow247.top/watch/dazn-1-spain/
 #EXTINF:-1 group-title="Spain",DAZN 2 Spain
 https://dlstreams.pk/stream/stream-446.php
@@ -2081,8 +2001,6 @@ https://tvnow247.top/watch/movistar-golf/
 https://dlstreams.pk/stream/stream-84.php
 #EXTINF:-1 group-title="Spain",Movistar Laliga
 https://tvnow247.top/watch/movistar-laliga/
-#EXTINF:-1 group-title="Spain",Movistar Liga de Campeones
-https://dlstreams.pk/stream/stream-435.php
 #EXTINF:-1 group-title="Spain",Movistar Liga de Campeones
 https://tvnow247.top/watch/movistar-liga-de-campeones/
 #EXTINF:-1 group-title="Spain",Movistar Supercopa de España
@@ -2202,15 +2120,11 @@ https://dlstreams.pk/stream/stream-63.php
 #EXTINF:-1 group-title="Turkiye",beIN SPORTS 2 Turkey
 https://tvnow247.top/watch/bein-sports-2-turkey/
 #EXTINF:-1 group-title="Turkiye",beIN SPORTS 3 Turkey
-https://dlstreams.pk/stream/stream-64.php
-#EXTINF:-1 group-title="Turkiye",beIN SPORTS 3 Turkey
 https://tvnow247.top/watch/bein-sports-3-turkey/
 #EXTINF:-1 group-title="Turkiye",beIN SPORTS 4 Turkey
 https://dlstreams.pk/stream/stream-67.php
 #EXTINF:-1 group-title="Turkiye",beIN SPORTS 4 Turkey
 https://tvnow247.top/watch/bein-sports-4-turkey/
-#EXTINF:-1 group-title="Turkiye",bein Sports 5 Turkey
-https://dlstreams.pk/stream/stream-1010.php
 #EXTINF:-1 group-title="Turkiye",bein Sports 5 Turkey
 https://tvnow247.top/watch/bein-sports-5-turkey/
 #EXTINF:-1 group-title="Turkiye",Kanal D Turkey
@@ -2444,8 +2358,6 @@ https://dlstreams.pk/stream/stream-682.php
 #EXTINF:-1 group-title="United Kingdom",Sky Showcase UK
 https://tvnow247.top/watch/sky-showcase/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Action UK
-https://dlstreams.pk/stream/stream-37.php
-#EXTINF:-1 group-title="United Kingdom",Sky Sports Action UK
 https://tvnow247.top/watch/sky-sports-action/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Cricket
 https://dlstreams.pk/stream/stream-65.php
@@ -2456,15 +2368,11 @@ https://dlstreams.pk/stream/stream-60.php
 #EXTINF:-1 group-title="United Kingdom",Sky Sports F1 UK
 https://tvnow247.top/watch/sky-sports-f1-1/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Football UK
-https://dlstreams.pk/stream/stream-35.php
-#EXTINF:-1 group-title="United Kingdom",Sky Sports Football UK
 https://tvnow247.top/watch/sky-sports-football/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Golf UK
 https://dlstreams.pk/stream/stream-70.php
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Golf UK
 https://tvnow247.top/watch/sky-sports-golf-2/
-#EXTINF:-1 group-title="United Kingdom",Sky Sports Main Event
-https://dlstreams.pk/stream/stream-38.php
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Main Event
 https://tvnow247.top/watch/sky-sports-main-event/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports MIX UK
@@ -2473,8 +2381,6 @@ https://tvnow247.top/watch/sky-sports-mix-uk/
 https://dlstreams.pk/stream/stream-366.php
 #EXTINF:-1 group-title="United Kingdom",Sky Sports News UK
 https://tvnow247.top/watch/sky-sports-news-uk/
-#EXTINF:-1 group-title="United Kingdom",Sky sports Premier League
-https://dlstreams.pk/stream/stream-130.php
 #EXTINF:-1 group-title="United Kingdom",Sky sports Premier League
 https://tvnow247.top/watch/sky-sports-premier-league/
 #EXTINF:-1 group-title="United Kingdom",Sky Sports Racing UK
@@ -2492,15 +2398,11 @@ https://dlstreams.pk/stream/stream-361.php
 #EXTINF:-1 group-title="United Kingdom",Sky Witness HD
 https://tvnow247.top/watch/sky-witness-hd/
 #EXTINF:-1 group-title="United Kingdom",TNT Sports 1 UK
-https://dlstreams.pk/stream/stream-31.php
-#EXTINF:-1 group-title="United Kingdom",TNT Sports 1 UK
 https://tvnow247.top/watch/tnt-sports-1/
 #EXTINF:-1 group-title="United Kingdom",TNT Sports 2 UK
 https://dlstreams.pk/stream/stream-32.php
 #EXTINF:-1 group-title="United Kingdom",TNT Sports 2 UK
 https://tvnow247.top/watch/tnt-sports-2/
-#EXTINF:-1 group-title="United Kingdom",TNT Sports 3 UK
-https://dlstreams.pk/stream/stream-33.php
 #EXTINF:-1 group-title="United Kingdom",TNT Sports 3 UK
 https://tvnow247.top/watch/tnt-sports-3/
 #EXTINF:-1 group-title="United Kingdom",TNT Sports 4 UK
@@ -2508,131 +2410,507 @@ https://dlstreams.pk/stream/stream-34.php
 #EXTINF:-1 group-title="United Kingdom",TNT Sports 4 UK
 https://tvnow247.top/watch/tnt-sports-4/
 #EXTINF:-1 group-title="United Kingdom",Viaplay Sports 1 UK
-https://dlstreams.pk/stream/stream-451.php
-#EXTINF:-1 group-title="United Kingdom",Viaplay Sports 1 UK
 https://tvnow247.top/watch/viaplay-sports-1/
 #EXTINF:-1 group-title="United Kingdom",Viaplay Sports 2 UK
 https://dlstreams.pk/stream/stream-550.php
 #EXTINF:-1 group-title="United Kingdom",Viaplay Sports 2 UK
 https://tvnow247.top/watch/viaplay-sports-2/
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://streamer.st/embed/nba/2026-12-25/mia-bos
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://dlstreams.pk/cast/stream-231.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://dlstreams.pk/cast/stream-521.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://dlstreams.pk/stream/stream-626.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://dlstreams.pk/cast/stream-896.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://streameast.cool/nba/miami-heat-boston-celtics/54807840
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://dlstreams.pk/cast/stream-6.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://dlstreams.pk/cast/stream-11.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/60gqqwmy/8a574b01707f.png" group-title="Upcoming Events | National Basketball Association",Boston Celtics - Miami Heat
-https://new.thetvapp.plus/tv-live/nba/miami-heat-boston-celtics/9687285720
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
-https://streamer.st/embed/nba/2026-12-25/phi-lal
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
-https://dlstreams.pk/cast/stream-4.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
-https://streameast.cool/nba/los-angeles-lakers-philadelphia-76ers/54807872
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
-https://dlstreams.pk/cast/stream-9.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YBZ2my49/21b99ecadc78.png" group-title="Upcoming Events | National Basketball Association",Los Angeles Lakers - Philadelphia 76ers
-https://new.thetvapp.plus/tv-live/nba/los-angeles-lakers-philadelphia-76ers/9687291376
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://streamer.st/embed/nba/2026-12-25/sa-ny
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-116.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-115.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-114.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-101.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-134.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-51.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-766.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXBhWZCV/d57201fdccbd.png" group-title="Upcoming Events | Australian Big Bash League",Perth Scorchers - Melbourne Stars
 https://dlstreams.pk/stream/stream-449.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-61.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-45.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-44.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-38.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-36.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-144.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-5.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-7.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-437.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-875.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-128.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-150.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-800.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXBhWZCV/d57201fdccbd.png" group-title="Upcoming Events | Australian Big Bash League",Perth Scorchers - Melbourne Stars
+https://dlstreams.pk/cast/stream-598.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXBhWZCV/d57201fdccbd.png" group-title="Upcoming Events | Australian Big Bash League",Perth Scorchers - Melbourne Stars
+https://dlstreams.pk/cast/stream-370.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXBhWZCV/d57201fdccbd.png" group-title="Upcoming Events | Australian Big Bash League",Perth Scorchers - Melbourne Stars
+https://dlstreams.pk/cast/stream-420.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SXBhWZCV/d57201fdccbd.png" group-title="Upcoming Events | Australian Big Bash League",Perth Scorchers - Melbourne Stars
+https://dlstreams.pk/cast/stream-588.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3mH9bV6G/35d52fbb7caa.png" group-title="Upcoming Events | Belgian Pro League",Club Brugge - Royal Charleroi SC
+https://dlstreams.pk/cast/stream-55.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3mH9bV6G/35d52fbb7caa.png" group-title="Upcoming Events | Belgian Pro League",Club Brugge - Royal Charleroi SC
+https://dlstreams.pk/stream/stream-3049.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Myxs7j3w/e22413cd4f51.png" group-title="Upcoming Events | Belgian Pro League",KV Kortrijk - Cercle Brugge KSV
+https://dlstreams.pk/cast/stream-76.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RkDL34j4/bdc8f68f83cb.png" group-title="Upcoming Events | Belgian Pro League",RAAL La Louvière - Waasland-Beveren
+https://dlstreams.pk/cast/stream-106.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/r2Gyh1Qw/59759f7b6633.png" group-title="Upcoming Events | Belgian Pro League",Standard Liege - Union St.-Gilloise
+https://dlstreams.pk/cast/stream-107.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/V0rn5grF/3459a3eb8e12.png" group-title="Upcoming Events | English League Championship",Blackburn Rovers - Birmingham City
+https://dlstreams.pk/cast/stream-157.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/V0rn5grF/3459a3eb8e12.png" group-title="Upcoming Events | English League Championship",Blackburn Rovers - Birmingham City
+https://dlstreams.pk/stream/stream-1060.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/V0rn5grF/3459a3eb8e12.png" group-title="Upcoming Events | English League Championship",Blackburn Rovers - Birmingham City
+https://dlstreams.pk/cast/stream-430.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/V0rn5grF/3459a3eb8e12.png" group-title="Upcoming Events | English League Championship",Blackburn Rovers - Birmingham City
+https://dlstreams.pk/stream/stream-1023.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/V0rn5grF/3459a3eb8e12.png" group-title="Upcoming Events | English League Championship",Blackburn Rovers - Birmingham City
+https://dlstreams.pk/stream/stream-95.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/V0rn5grF/3459a3eb8e12.png" group-title="Upcoming Events | English League Championship",Blackburn Rovers - Birmingham City
+https://dlstreams.pk/stream/stream-4118.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRc8zJQc/760d3177539d.png" group-title="Upcoming Events | English League Championship",Bolton Wanderers - Burnley
+https://dlstreams.pk/cast/stream-105.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRc8zJQc/760d3177539d.png" group-title="Upcoming Events | English League Championship",Bolton Wanderers - Burnley
+https://dlstreams.pk/stream/stream-308.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRc8zJQc/760d3177539d.png" group-title="Upcoming Events | English League Championship",Bolton Wanderers - Burnley
+https://dlstreams.pk/stream/stream-3008.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZRc8zJQc/760d3177539d.png" group-title="Upcoming Events | English League Championship",Bolton Wanderers - Burnley
+https://dlstreams.pk/stream/stream-4109.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s8fNVMj/a972c57d8a01.png" group-title="Upcoming Events | English League Championship",Cardiff City - Millwall
+https://dlstreams.pk/cast/stream-156.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s8fNVMj/a972c57d8a01.png" group-title="Upcoming Events | English League Championship",Cardiff City - Millwall
+https://dlstreams.pk/stream/stream-3031.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1TTs8R/8cfef86bfe8e.png" group-title="Upcoming Events | English League Championship",Charlton Athletic - Southampton
+https://dlstreams.pk/cast/stream-154.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/TD1TTs8R/8cfef86bfe8e.png" group-title="Upcoming Events | English League Championship",Charlton Athletic - Southampton
+https://dlstreams.pk/stream/stream-3032.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zHNCrpGx/ecd93f4dd84b.png" group-title="Upcoming Events | English League Championship",Lincoln City - West Bromwich Albion
+https://streamer.st/embed/efl-championship/2026-12-26/lcn-wba
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zHNCrpGx/ecd93f4dd84b.png" group-title="Upcoming Events | English League Championship",Lincoln City - West Bromwich Albion
+https://dlstreams.pk/cast/stream-155.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/zHNCrpGx/ecd93f4dd84b.png" group-title="Upcoming Events | English League Championship",Lincoln City - West Bromwich Albion
+https://dlstreams.pk/stream/stream-3033.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bMgsNx9v/3564735685eb.png" group-title="Upcoming Events | English League Championship",Portsmouth - Watford
+https://dlstreams.pk/cast/stream-153.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bMgsNx9v/3564735685eb.png" group-title="Upcoming Events | English League Championship",Portsmouth - Watford
+https://dlstreams.pk/stream/stream-3034.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Ps1k3z5z/e0dc04f5d0ea.png" group-title="Upcoming Events | English League Championship",Preston North End - Derby County
+https://dlstreams.pk/cast/stream-108.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Ps1k3z5z/e0dc04f5d0ea.png" group-title="Upcoming Events | English League Championship",Preston North End - Derby County
+https://dlstreams.pk/stream/stream-3035.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRGKyw9P/4ab85fd7be45.png" group-title="Upcoming Events | English League Championship",Queens Park Rangers - Bristol City
+https://dlstreams.pk/cast/stream-152.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hRGKyw9P/4ab85fd7be45.png" group-title="Upcoming Events | English League Championship",Queens Park Rangers - Bristol City
+https://dlstreams.pk/stream/stream-3036.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
 https://dlstreams.pk/stream/stream-49.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-1021.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-375.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-466.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-625.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-82.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-98.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/stream/stream-461.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://streameast.cool/nba/san-antonio-spurs-new-york-knicks/54807808
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://new.thetvapp.plus/tv-live/nba/san-antonio-spurs-new-york-knicks/9687280064
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-379.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/39Pn7Jdd/bc7ce7c30f55.png" group-title="Upcoming Events | National Basketball Association",New York Knicks - San Antonio Spurs
-https://dlstreams.pk/cast/stream-10.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
-https://streamer.st/embed/nfl/2026-12-25/gb-chi
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
-https://dlstreams.pk/cast/stream-839.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
-https://dlstreams.pk/stream/stream-111.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
-https://dlstreams.pk/cast/stream-113.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/cast/stream-128.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/cast/stream-493.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/stream/stream-35.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/stream/stream-622.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/stream/stream-1061.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/stream/stream-494.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/cast/stream-925.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/stream/stream-1024.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/cast/stream-787.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/cast/stream-1073.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/stream/stream-3007.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/stream/stream-4108.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4C2nk6P/eb09b90990bf.png" group-title="Upcoming Events | English League Championship",Sheffield United - Middlesbrough
+https://dlstreams.pk/cast/stream-400.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HTyWPxFD/67105d861ac9.png" group-title="Upcoming Events | English League Championship",Stoke City - Wrexham
+https://dlstreams.pk/cast/stream-151.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HTyWPxFD/67105d861ac9.png" group-title="Upcoming Events | English League Championship",Stoke City - Wrexham
+https://dlstreams.pk/cast/stream-910.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/WvCXrS65/c5a7cf27e154.png" group-title="Upcoming Events | English League Championship",West Ham United - Norwich City
+https://dlstreams.pk/cast/stream-110.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0j4Gn8w0/4a1b90e6f7c2.png" group-title="Upcoming Events | English League Championship",Wolverhampton Wanderers - Swansea City
+https://streamer.st/embed/efl-championship/2026-12-26/wol-swa
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0j4Gn8w0/4a1b90e6f7c2.png" group-title="Upcoming Events | English League Championship",Wolverhampton Wanderers - Swansea City
+https://dlstreams.pk/cast/stream-109.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0j4Gn8w0/4a1b90e6f7c2.png" group-title="Upcoming Events | English League Championship",Wolverhampton Wanderers - Swansea City
+https://dlstreams.pk/stream/stream-3037.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-61.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://streamer.st/embed/pl/2026-12-26/avl-lee
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
 https://dlstreams.pk/cast/stream-3.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
-https://streameast.cool/nfl/green-bay-packers-chicago-bears/49260128
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PsFFjFgG/060da4365372.png" group-title="Upcoming Events | NFL",Chicago Bears - Green Bay Packers
-https://new.thetvapp.plus/tv-live/nfl/green-bay-packers-chicago-bears/8706727624
-#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
-https://streamer.st/embed/nfl/2026-12-25/buf-den
-#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-466.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-91.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-134.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-2.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-461.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://new.thetvapp.plus/tv-live/premier-league/aston-villa-leeds-united/9705209584
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://streameast.cool/premier-league/aston-villa-leeds-united/54909248
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-343.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-595.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-3010.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-3001.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-31.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-33.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-455.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-432.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-845.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-125.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-123.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-559.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-121.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-463.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-1020.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-913.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-983.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-64.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-149.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-599.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-1063.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-414.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-140.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-445.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-3051.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-4102.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-870.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/cast/stream-81.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-5011.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4ZhBDkSg/ce724af1f80e.png" group-title="Upcoming Events | English Premier League",Aston Villa - Leeds United
+https://dlstreams.pk/stream/stream-2001.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-4.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://streamer.st/embed/pl/2026-12-26/eve-sun
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
 https://dlstreams.pk/cast/stream-1.php
-#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
-https://streameast.cool/nfl/denver-broncos-buffalo-bills/49260160
-#EXTINF:-1 tvg-logo="https://i.ibb.co/zhxJRgJW/e01f4688fe0a.png" group-title="Upcoming Events | NFL",Denver Broncos - Buffalo Bills
-https://new.thetvapp.plus/tv-live/nfl/denver-broncos-buffalo-bills/8706733280
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://new.thetvapp.plus/tv-live/premier-league/everton-sunderland/9710882552
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://streameast.cool/premier-league/everton-sunderland/54941344
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-589.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-126.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-873.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-448.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-139.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-464.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-59.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-457.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-987.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-915.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-637.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-1047.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-580.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-465.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/cast/stream-806.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-93.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-143.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-5012.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qYcTb92T/d98ce469d912.png" group-title="Upcoming Events | English Premier League",Everton - Sunderland
+https://dlstreams.pk/stream/stream-2002.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-5.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://streamer.st/embed/pl/2026-12-26/ful-bha
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-6.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://new.thetvapp.plus/tv-live/premier-league/fulham-brighton-and-hove-albion/9710888208
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://streameast.cool/premier-league/fulham-brighton-and-hove-albion/54941376
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-186.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-592.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-871.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-68.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-456.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-985.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-638.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-914.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-1010.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-467.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/cast/stream-1048.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-92.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-433.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-3002.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-4101.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-5013.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-557.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkbYfvHs/3ff157fd1e85.png" group-title="Upcoming Events | English Premier League",Fulham - Brighton & Hove Albion
+https://dlstreams.pk/stream/stream-2003.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://dlstreams.pk/stream/stream-38.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://streamer.st/embed/pl/2026-12-26/hul-liv
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://new.thetvapp.plus/tv-live/premier-league/hull-city-liverpool-fc/9710905176
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://streameast.cool/premier-league/hull-city-liverpool-fc/54941472
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://dlstreams.pk/cast/stream-189.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://dlstreams.pk/cast/stream-53.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://dlstreams.pk/cast/stream-769.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://dlstreams.pk/stream/stream-130.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/hFs6cwZZ/b023109bbf71.png" group-title="Upcoming Events | English Premier League",Hull City - Liverpool
+https://dlstreams.pk/cast/stream-131.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-7.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://streamer.st/embed/pl/2026-12-26/ips-bre
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-9.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-11.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://new.thetvapp.plus/tv-live/premier-league/brentford-ipswich-town/9710893864
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://streameast.cool/premier-league/brentford-ipswich-town/54941408
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-187.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-591.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-447.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-872.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-69.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-988.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-458.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-916.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-56.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-632.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-809.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-434.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-1049.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-468.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-94.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-142.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/cast/stream-8.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-3003.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-4105.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-5014.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-2004.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/W4gVwwD5/771f1e2f7a46.png" group-title="Upcoming Events | English Premier League",Ipswich Town - Brentford
+https://dlstreams.pk/stream/stream-85.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xh3Lv9F/ced3859b4cab.png" group-title="Upcoming Events | English Premier League",Newcastle United - Manchester City
+https://streamer.st/embed/pl/2026-12-26/new-mci
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xh3Lv9F/ced3859b4cab.png" group-title="Upcoming Events | English Premier League",Newcastle United - Manchester City
+https://new.thetvapp.plus/tv-live/premier-league/newcastle-united-manchester-city/9710910832
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xh3Lv9F/ced3859b4cab.png" group-title="Upcoming Events | English Premier League",Newcastle United - Manchester City
+https://streameast.cool/premier-league/newcastle-united-manchester-city/54941504
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xh3Lv9F/ced3859b4cab.png" group-title="Upcoming Events | English Premier League",Newcastle United - Manchester City
+https://dlstreams.pk/stream/stream-435.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xh3Lv9F/ced3859b4cab.png" group-title="Upcoming Events | English Premier League",Newcastle United - Manchester City
+https://dlstreams.pk/cast/stream-819.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xh3Lv9F/ced3859b4cab.png" group-title="Upcoming Events | English Premier League",Newcastle United - Manchester City
+https://dlstreams.pk/cast/stream-437.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://streamer.st/embed/pl/2026-12-26/tot-bou
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-10.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-188.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-590.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-771.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-86.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-572.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-223.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/stream/stream-141.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/stream/stream-3030.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/stream/stream-4111.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/stream/stream-2005.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-63.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/cast/stream-446.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/twgbrPWf/cea7dc467b88.png" group-title="Upcoming Events | English Premier League",Tottenham Hotspur - AFC Bournemouth
+https://dlstreams.pk/stream/stream-5015.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://dlstreams.pk/stream/stream-116.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://streamer.st/embed/nba/2026-12-26/cha-atl
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://dlstreams.pk/stream/stream-98.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://dlstreams.pk/cast/stream-101.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://streamer.st/embed/nba/2026-12-26/cha-atl/away
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://new.thetvapp.plus/tv-live/nba/charlotte-hornets-atlanta-hawks/9696159984
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://streameast.cool/nba/charlotte-hornets-atlanta-hawks/54858048
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://dlstreams.pk/cast/stream-90.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://dlstreams.pk/stream/stream-1022.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://dlstreams.pk/cast/stream-12.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ycv7T50H/138ea6a456d5.png" group-title="Upcoming Events | National Basketball Association",Atlanta Hawks - Charlotte Hornets
+https://dlstreams.pk/stream/stream-625.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FkWY9Km8/0b6c85473d73.png" group-title="Upcoming Events | National Basketball Association",Utah Jazz - Indiana Pacers
+https://dlstreams.pk/stream/stream-82.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FkWY9Km8/0b6c85473d73.png" group-title="Upcoming Events | National Basketball Association",Utah Jazz - Indiana Pacers
+https://streamer.st/embed/nba/2026-12-26/ind-utah
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FkWY9Km8/0b6c85473d73.png" group-title="Upcoming Events | National Basketball Association",Utah Jazz - Indiana Pacers
+https://streamer.st/embed/nba/2026-12-26/ind-utah/away
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FkWY9Km8/0b6c85473d73.png" group-title="Upcoming Events | National Basketball Association",Utah Jazz - Indiana Pacers
+https://new.thetvapp.plus/tv-live/nba/utah-jazz-indiana-pacers/9696165640
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FkWY9Km8/0b6c85473d73.png" group-title="Upcoming Events | National Basketball Association",Utah Jazz - Indiana Pacers
+https://streameast.cool/nba/utah-jazz-indiana-pacers/54858080
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FkWY9Km8/0b6c85473d73.png" group-title="Upcoming Events | National Basketball Association",Utah Jazz - Indiana Pacers
+https://dlstreams.pk/cast/stream-14.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://dlstreams.pk/stream/stream-626.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://streamer.st/embed/nba/2026-12-26/por-wsh
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://streamer.st/embed/nba/2026-12-26/por-wsh/away
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://new.thetvapp.plus/tv-live/nba/washington-wizards-portland-trail-blazers/9696154328
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://streameast.cool/nba/washington-wizards-portland-trail-blazers/54858016
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://dlstreams.pk/cast/stream-778.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://dlstreams.pk/cast/stream-20.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://dlstreams.pk/cast/stream-15.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z1xzN7jw/63b06712be8f.png" group-title="Upcoming Events | National Basketball Association",Washington Wizards - Portland Trail Blazers
+https://dlstreams.pk/stream/stream-145.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://streamer.st/embed/nfl/2026-12-26/cin-ind
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/stream/stream-36.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/stream/stream-37.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/cast/stream-375.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/stream/stream-78.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/cast/stream-150.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://new.thetvapp.plus/tv-live/nfl/indianapolis-colts-cincinnati-bengals/8706795496
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://streameast.cool/nfl/indianapolis-colts-cincinnati-bengals/49260512
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/stream/stream-405.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/cast/stream-840.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/stream/stream-1026.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/cast/stream-810.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/stream/stream-115.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WxVf2YQ/3b4004962f87.png" group-title="Upcoming Events | NFL",Indianapolis Colts - Cincinnati Bengals
+https://dlstreams.pk/cast/stream-379.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/z1PH7nz/c51216344d38.png" group-title="Upcoming Events | Russian KHL",Lokomotiv Yaroslavl - Spartak Moscow
+https://dlstreams.pk/stream/stream-127.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dsb5gSY7/93bd404dff9d.png" group-title="Upcoming Events | Scottish Premiership",Celtic - Motherwell
+https://dlstreams.pk/cast/stream-185.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dsb5gSY7/93bd404dff9d.png" group-title="Upcoming Events | Scottish Premiership",Celtic - Motherwell
+https://dlstreams.pk/stream/stream-4110.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5Wzt27Qc/b087d0e9816b.png" group-title="Upcoming Events | Scottish Premiership",Dundee - St Mirren
+https://dlstreams.pk/cast/stream-184.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9H9QKqmd/3c2f6f5488a7.png" group-title="Upcoming Events | Scottish Premiership",Falkirk - Dundee United
+https://dlstreams.pk/cast/stream-182.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7JGQc1s5/4bb78845b397.png" group-title="Upcoming Events | Scottish Premiership",Kilmarnock - Rangers
+https://dlstreams.pk/stream/stream-451.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7JGQc1s5/4bb78845b397.png" group-title="Upcoming Events | Scottish Premiership",Kilmarnock - Rangers
+https://dlstreams.pk/cast/stream-571.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7JGQc1s5/4bb78845b397.png" group-title="Upcoming Events | Scottish Premiership",Kilmarnock - Rangers
+https://dlstreams.pk/stream/stream-148.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7JGQc1s5/4bb78845b397.png" group-title="Upcoming Events | Scottish Premiership",Kilmarnock - Rangers
+https://dlstreams.pk/cast/stream-991.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DHkpw8Vs/c0d5f5ceb79f.png" group-title="Upcoming Events | Scottish Premiership",St Johnstone - Aberdeen
+https://dlstreams.pk/cast/stream-183.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HD51JZDj/5fbe9c4e1b87.png" group-title="USA",A&E
 https://dlstreams.pk/stream/stream-302.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HD51JZDj/5fbe9c4e1b87.png" group-title="USA",A&E
@@ -2753,8 +3031,6 @@ https://cbsnews.akamaized.net/hls/live/2020607/cbsnsac_2/master.m3u8
 https://dlstreams.pk/stream/stream-910.php
 #EXTINF:-1 group-title="USA",CBS Sports Golazo
 https://tvnow247.top/watch/cbs-sports-golazo/
-#EXTINF:-1 tvg-logo="https://i.ibb.co/DPBpF4y3/8912c0764002.png" group-title="USA",CBS Sports Network
-https://dlstreams.pk/stream/stream-308.php
 #EXTINF:-1 group-title="USA",CBS Sports Network (CBSSN)
 https://tvnow247.top/watch/cbs-sports-network/
 #EXTINF:-1 group-title="USA",CBS USA
@@ -2858,7 +3134,11 @@ https://dlstreams.pk/stream/stream-315.php
 #EXTINF:-1 group-title="USA",E! Entertainment Television
 https://tvnow247.top/watch/e-entertainment-television/
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN
+https://dlstreams.pk/stream/stream-44.php
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN
 https://tvnow247.top/watch/espn-usa/
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN 2
+https://dlstreams.pk/stream/stream-45.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN 2
 https://tvnow247.top/watch/espn2-usa/
 #EXTINF:-1 tvg-logo="https://i.ibb.co/rRnbTgPY/e96e242a1058.png" group-title="USA",ESPN Deportes
@@ -3209,8 +3489,6 @@ https://tvnow247.top/watch/newsmax-usa/
 https://dlstreams.pk/stream/stream-292.php
 #EXTINF:-1 group-title="USA",NewsNation USA
 https://tvnow247.top/watch/newsnation-usa/
-#EXTINF:-1 tvg-logo="https://i.ibb.co/4n4pGnJV/ae0540c6a9a4.png" group-title="USA",NFL Network
-https://dlstreams.pk/stream/stream-405.php
 #EXTINF:-1 tvg-logo="https://i.ibb.co/4n4pGnJV/ae0540c6a9a4.png" group-title="USA",NFL Network
 https://tvnow247.top/watch/nfl-network/
 #EXTINF:-1 tvg-logo="https://i.ibb.co/20Cgs8kq/0687a68cae75.png" group-title="USA",NFL RedZone
